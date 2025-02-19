@@ -18,6 +18,9 @@ export default {
         deepBlue: "#10141E",
         lightBlue: "#1290FF",
         grey: "#F5F5F5",
+        grey2: "#F7F7F8",
+        "border-gray": "#E2E2E2",
+        darkBlue: "#192133",
       },
       maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
       boxShadow: {
@@ -25,6 +28,9 @@ export default {
           "0px 4px 4.4px 0px #191F2F inset, 0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #05070A",
         "button-secondary":
           "0px 6px 5px -5px #B5B5B53B, 0px 1px 0px 0px #DEDEDE",
+        "feature-card": "0px 11px 9px -12px #C5C5C540",
+        "feature-card-icon":
+          "0px 8px 3.4px -6px #8A8A8A80, 0px 1px 0px 0px #0D121B, 0px 1px 0px 0px #283552",
       },
       backgroundImage: {
         "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",
