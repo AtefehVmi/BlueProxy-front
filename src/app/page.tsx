@@ -1,3 +1,4 @@
+import ExploreProxyServices from "@/modules/dashboard/ExploreProxyServices";
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
@@ -13,6 +14,7 @@ export default function Home() {
       <div className="py-24"></div>
       <Proxies />
       <div className="py-24"></div>
+      <ExploreProxyServices />
     </div>
   );
 }
