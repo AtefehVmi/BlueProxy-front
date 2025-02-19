@@ -19,7 +19,9 @@ export default {
         lightBlue: "#1290FF",
         grey: "#F5F5F5",
         grey2: "#F7F7F8",
+        grey3: "#B1B1B1",
         "border-gray": "#E2E2E2",
+        "border-gray-2": "#E9E9E9",
         darkBlue: "#192133",
       },
       maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
@@ -31,11 +33,17 @@ export default {
         "feature-card": "0px 11px 9px -12px #C5C5C540",
         "feature-card-icon":
           "0px 8px 3.4px -6px #8A8A8A80, 0px 1px 0px 0px #0D121B, 0px 1px 0px 0px #283552",
+        "tag-border": "0px 2px 2px -2px #DDDDDD52",
       },
       backgroundImage: {
         "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",
       },
-      fontSize: { 45: ["45px", "59px"], 10: ["10px", "13px"] },
+      fontSize: {
+        45: ["45px", "59px"],
+        10: ["10px", "13px"],
+        22: "22px",
+        13: ["13px", "16px"],
+      },
     },
   },
   plugins: [],

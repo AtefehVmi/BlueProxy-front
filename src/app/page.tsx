@@ -1,6 +1,7 @@
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
+import Proxies from "@/modules/dashboard/Proxies";
 
 export default function Home() {
   return (
@@ -9,6 +10,9 @@ export default function Home() {
       <div className="py-8"></div>
       <PremiumQualityProxies />
       <Features />
+      <div className="py-24"></div>
+      <Proxies />
+      <div className="py-24"></div>
     </div>
   );
 }
