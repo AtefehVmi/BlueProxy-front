@@ -5,7 +5,7 @@ import Proxies from "@/modules/dashboard/Proxies";
 
 export default function Home() {
   return (
-    <div className="max-w-1512 mx-auto">
+    <div className="max-w-1512 mx-auto overflow-hidden">
       <Hero />
       <div className="py-8"></div>
       <PremiumQualityProxies />

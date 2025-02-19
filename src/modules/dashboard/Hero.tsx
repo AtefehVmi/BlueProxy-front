@@ -3,12 +3,19 @@ import TextXs from "@/components/Typography/TextXs";
 import GoogleIcon from "public/icons/google-icon.svg";
 import DashboardImage from "public/dashboard-image.png";
 import Image from "next/image";
+import TextureImage from "public/hero-texture.png";
 
 const Hero = () => {
   return (
-    <div>
+    <div className="relative">
+      <Image
+        src={TextureImage}
+        alt=""
+        className="absolute z-0 top-8"
+        quality={100}
+      />
       <div className="max-w-1404 ml-auto flex gap-6 items-center pt-16">
-        <div className="max-w-[36.75rem]">
+        <div className="max-w-[36.75rem] z-50">
           <h1 className="font-medium text-45">
             Your key to unrestricted
             <br /> internet access
@@ -26,7 +33,7 @@ const Hero = () => {
             </Button>
           </div>
         </div>
-        <div className="">
+        <div className="z-50">
           <Image
             src={DashboardImage}
             quality={100}

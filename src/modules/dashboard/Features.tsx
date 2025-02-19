@@ -5,11 +5,18 @@ import SearchIcon from "public/icons/search-icon.svg";
 import DataScrapingIcon from "public/icons/data-scrape.svg";
 import SettingIcon from "public/icons/setting-icon.svg";
 import FeaturesCard from "./FeaturesCard";
+import TextureImage from "public/features-texture.png";
 
 const Features = () => {
   return (
-    <div className="">
-      <div className="relative max-w-[309px] mx-auto flex items-center justify-center">
+    <div className="relative">
+      <Image
+        alt=""
+        src={TextureImage}
+        quality={100}
+        className="absolute -z-10 -top-28 left-24"
+      />
+      <div className="relative z-50 max-w-[309px] mx-auto flex items-center justify-center">
         <Image
           src={MaskImage}
           alt=""
@@ -19,7 +26,7 @@ const Features = () => {
         <p className="text-3xl font-medium z-10">The best for a reason</p>
       </div>
 
-      <div className="mt-16 max-w-1310 mx-auto grid grid-cols-4 gap-9">
+      <div className="mt-16 z-50 max-w-1310 mx-auto grid grid-cols-4 gap-9">
         <FeaturesCard
           icon={ShieldIcon}
           title="Brand Protection"
@@ -77,7 +84,7 @@ const Features = () => {
         />
       </div>
 
-      <p className="mt-11 text-10 font-medium text-lightBlue text-center">
+      <p className="mt-11 z-50 text-10 font-medium text-lightBlue text-center">
         AND MANY MORE ...
       </p>
     </div>
