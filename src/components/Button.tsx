@@ -3,6 +3,7 @@ import React from "react";
 import Loader from "./Loader";
 import { UrlObject } from "url";
 import cn from "@/utils/cn";
+import Image from "next/image";
 
 type Url = string | UrlObject;
 
@@ -11,9 +12,9 @@ type CustomProps = {
   className?: string;
   loading?: boolean;
   disabled?: boolean;
-  Icon?: React.ElementType;
+  Icon?: string;
   children?: React.ReactNode;
-  RightIcon?: React.ElementType;
+  RightIcon?: string;
 };
 
 // Define the props for the anchor tag
@@ -51,6 +52,9 @@ const Button = ({
 
   const isDisabled = loading || disabled;
 
+  const renderIcon = (src: string | undefined) =>
+    src ? <Image src={src} alt="icon" /> : null;
+
   if (href) {
     return (
       <Link
@@ -58,9 +62,9 @@ const Button = ({
         className={cn(baseStyle, variantStyle, className)}
         {...(props as AnchorProps)}
       >
-        {Icon && <Icon />}
+        {renderIcon(Icon)}
         {children}
-        {RightIcon && <RightIcon />}
+        {renderIcon(RightIcon)}
       </Link>
     );
   }
@@ -71,9 +75,9 @@ const Button = ({
       disabled={isDisabled}
       {...(props as ButtonProps)}
     >
-      {Icon && <Icon />}
+      {renderIcon(Icon)}
       {children}
-      {RightIcon && <RightIcon />}
+      {renderIcon(RightIcon)}
       {loading && <Loader />}
     </button>
   );
