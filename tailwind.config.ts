@@ -15,6 +15,17 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        deepBlue: "#10141E",
+      },
+      maxWidth: { 1310: "1310px" },
+      boxShadow: {
+        button:
+          "0px 4px 4.4px 0px #191F2F inset, 0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #05070A",
+        "button-secondary":
+          "0px 6px 5px -5px #B5B5B53B, 0px 1px 0px 0px #DEDEDE",
+      },
+      backgroundImage: {
+        "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",
       },
     },
   },
