@@ -16,6 +16,8 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
         deepBlue: "#10141E",
+        lightBlue: "#1290FF",
+        grey: "#F5F5F5",
       },
       maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
       boxShadow: {
@@ -27,7 +29,7 @@ export default {
       backgroundImage: {
         "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",
       },
-      fontSize: { 45: ["45px", "59px"] },
+      fontSize: { 45: ["45px", "59px"], 10: ["10px", "13px"] },
     },
   },
   plugins: [],

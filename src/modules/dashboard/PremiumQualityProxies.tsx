@@ -1,0 +1,56 @@
+import TextSm from "@/components/Typography/TextSm";
+import TextXs from "@/components/Typography/TextXs";
+import Image from "next/image";
+import ArrowDown from "public/arrow-down.png";
+import GlobeImage from "public/globe.png";
+
+const features = [
+  "90M+ Residential IPs",
+  "<15ms Ping",
+  "99.9% Uptime Guarantee",
+];
+
+const PremiumQualityProxies = () => {
+  return (
+    <div className="max-w-1404 mx-auto">
+      <div>
+        <TextSm className="text-center">With Premium Quality Proxies</TextSm>
+        <div className="mt-12 flex items-center justify-center">
+          <Image quality={100} src={ArrowDown} alt="" />
+        </div>
+      </div>
+
+      <div className="py-5"></div>
+
+      <div className="flex relative">
+        <Image quality={100} src={GlobeImage} alt="globe" />
+        <div className="max-w-[402px] absolute left-[57%] top-[18%]">
+          <p className="text-10 font-medium text-lightBlue">
+            PREMIUM QUALITY PROXIES
+          </p>
+          <div className="mt-4 max-w-[382px]">
+            <p className="text-3xl font-medium">
+              More than just a proxy provider
+              <span className="text-lightBlue">.</span>
+            </p>
+            <TextSm className="mt-5 text-black/70">
+              Our residential proxy network offers over 15M IPs with an average
+              ping under 15ms, making it one of the fastest and most versatile
+              solutions. Explore the many use cases we support below.
+            </TextSm>
+          </div>
+          <ul className="flex gap-2 mt-6">
+            {features.map((item) => (
+              <li className="p-3 rounded-lg bg-grey" key={item}>
+                <TextXs className="font-medium whitespace-nowrap cursor-pointer hover:text-lightBlue">
+                  {item}
+                </TextXs>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default PremiumQualityProxies;
