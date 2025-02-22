@@ -1,4 +1,5 @@
 import BestProxySolution from "@/modules/dashboard/BestProxySolution";
+import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
 import ExploreProxyServices from "@/modules/dashboard/ExploreProxyServices";
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
@@ -19,6 +20,8 @@ export default function Home() {
       <div className="py-20"></div>
       <BestProxySolution />
       <div className="py-40"></div>
+      <BusinessProxyUsage />
+      <div className="py-24"></div>
     </div>
   );
 }

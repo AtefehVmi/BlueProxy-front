@@ -49,6 +49,7 @@ export default {
         22: "22px",
         13: ["13px", "16px"],
       },
+      gap: { 23: "23px" },
     },
   },
   plugins: [],
