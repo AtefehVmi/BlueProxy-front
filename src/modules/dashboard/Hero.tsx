@@ -17,7 +17,7 @@ const Hero = () => {
       />
       <div
         className={cn(
-          "max-w-1404 xl:max-w-full ml-auto xl:mx-auto",
+          "max-w-1404 ml-auto",
           "flex flex-col lg:flex-row gap-6 items-center pt-16 overflow-hidden xl:overflow-visible"
         )}
       >
