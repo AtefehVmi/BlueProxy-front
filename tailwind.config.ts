@@ -23,6 +23,7 @@ export default {
         grey4: "#505050",
         "border-gray": "#E2E2E2",
         "border-gray-2": "#E9E9E9",
+        "border-gray-3": "#F5F6F7",
         darkBlue: "#192133",
         lightBlue2: "#ECF7FC",
         borderBlue: "#E0F2FA",

@@ -1,0 +1,74 @@
+import cn from "@/utils/cn";
+import Image from "next/image";
+import Logo from "public/logo.svg";
+import TextSm from "./Typography/TextSm";
+import TextXs from "./Typography/TextXs";
+import Button from "./Button";
+import Link from "next/link";
+
+const navigation = [
+  { name: "Login", href: "" },
+  { name: "Register", href: "" },
+  { name: "Buy Proxy", href: "" },
+];
+
+const services = [
+  { name: "Residential Proxies", href: "" },
+  { name: "Datacenter Proxies", href: "" },
+  { name: "ISP Proxies", href: "" },
+];
+
+const Footer = () => {
+  return (
+    <div className={cn("border-t rounded border-border-gray-3")}>
+      <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex justify-between items-start">
+        <div>
+          <Image src={Logo} alt="" />
+          <TextSm className="mt-3 text-black/70">
+            Gain a competitive edge with our high-performing residential
+            proxies.
+          </TextSm>
+          <div className="mt-20 flex items-center gap-7">
+            <TextXs className="text-lightBlue font-medium">
+              NEED LARGER QUANTITIES?
+            </TextXs>
+            <Button variant="secondary">Chat with an agent</Button>
+          </div>
+          <p className="text-10 mt-5 text-black/50">
+            Our specialised proxy team of experts are always available to help
+            you find the right solution for any project.
+          </p>
+        </div>
+
+        <div className="flex gap-[71px]">
+          <div>
+            <TextSm className="font-medium mb-5">Services</TextSm>
+            <div className="flex flex-col gap-2.5">
+              {services.map((item) => (
+                <Link className="" href={item.href} key={item.name}>
+                  <TextSm className="text-black/70 hover:text-black">
+                    {item.name}
+                  </TextSm>
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <TextSm className="font-medium mb-5">Services</TextSm>
+            <div className="flex flex-col gap-2.5">
+              {navigation.map((item) => (
+                <Link href={item.href} key={item.name}>
+                  <TextSm className="text-black/70 hover:text-black">
+                    {item.name}
+                  </TextSm>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default Footer;
