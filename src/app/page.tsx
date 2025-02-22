@@ -3,6 +3,7 @@ import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
 import ExploreProxyServices from "@/modules/dashboard/ExploreProxyServices";
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
+import Locations from "@/modules/dashboard/Locations";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
 
@@ -22,6 +23,9 @@ export default function Home() {
       <div className="py-40"></div>
       <BusinessProxyUsage />
       <div className="py-24"></div>
+      <Locations />
+      <div className="py-12"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5"></div>
     </div>
   );
 }

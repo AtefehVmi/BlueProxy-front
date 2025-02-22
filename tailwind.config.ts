@@ -20,6 +20,7 @@ export default {
         grey: "#F5F5F5",
         grey2: "#F7F7F8",
         grey3: "#B1B1B1",
+        grey4: "#505050",
         "border-gray": "#E2E2E2",
         "border-gray-2": "#E9E9E9",
         darkBlue: "#192133",
@@ -27,6 +28,7 @@ export default {
         borderBlue: "#E0F2FA",
         lightBlue3: "#6CA4BE",
         lightBlue4: "#F3F9FC",
+        lightBlue5: "#E9F2F7",
       },
       maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
       boxShadow: {

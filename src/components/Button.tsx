@@ -47,7 +47,7 @@ const Button = ({
     variant === "primary" &&
       "bg-deepBlue text-white py-2.5 rounded-md hover:opacity-80 disabled:opacity-80 shadow-button",
     variant === "secondary" &&
-      "bg-button-gradient py-2.5 hover:opacity-80 rounded-md shadow-button-secondary"
+      "bg-button-gradient text-grey4 py-2.5 hover:opacity-80 rounded-md shadow-button-secondary"
   );
 
   const isDisabled = loading || disabled;
