@@ -1,0 +1,29 @@
+import Button from "@/components/Button";
+import TextSm from "@/components/Typography/TextSm";
+import Image from "next/image";
+import DashboardImage from "public/bottom-dashboard.png";
+import ChevronIcon from "public/icons/chevron-right.svg";
+
+const DashboardSignIn = () => {
+  return (
+    <div className="max-w-1512 mx-auto relative">
+      <Image src={DashboardImage} alt="" priority quality={100} />
+      <div className="absolute z-40 top-3/4 left-[29%]">
+        <p className="text-10 font-medium text-center text-lightBlue">
+          STREAMLINE YOUR PROXY MANAGEMENT
+        </p>
+        <h2 className="text-3xl text-center font-medium mt-4">
+          A Refreshed, Easy-to-Use Dashboard
+        </h2>
+        <TextSm className="text-black/70 text-center mt-3">
+          Experience a fresh, modern interface designed to simplify
+          configuration, tracking, and automation.
+        </TextSm>
+        <div className="flex justify-center items-center mt-8">
+          <Button RightIcon={ChevronIcon}>Sign in Now</Button>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default DashboardSignIn;

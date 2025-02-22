@@ -1,5 +1,6 @@
 import BestProxySolution from "@/modules/dashboard/BestProxySolution";
 import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
+import DashboardSignIn from "@/modules/dashboard/DashboardSignIn";
 import ExploreProxyServices from "@/modules/dashboard/ExploreProxyServices";
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
@@ -26,6 +27,7 @@ export default function Home() {
       <Locations />
       <div className="py-12"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5"></div>
+      <DashboardSignIn />
     </div>
   );
 }
