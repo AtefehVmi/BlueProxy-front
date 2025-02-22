@@ -9,7 +9,7 @@ import TextureImage from "public/features-texture.png";
 
 const Features = () => {
   return (
-    <div className="relative">
+    <div className="relative max-w-1512 mx-auto">
       <Image
         alt=""
         src={TextureImage}

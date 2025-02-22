@@ -7,7 +7,7 @@ import TextureImage from "public/hero-texture.png";
 
 const Hero = () => {
   return (
-    <div className="relative">
+    <div className="relative max-w-1512 mx-auto">
       <Image
         src={TextureImage}
         alt=""

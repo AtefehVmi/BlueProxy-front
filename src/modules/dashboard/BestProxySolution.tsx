@@ -1,0 +1,64 @@
+import TextSm from "@/components/Typography/TextSm";
+import TextXs from "@/components/Typography/TextXs";
+import Image from "next/image";
+import Divider from "public/divider.png";
+import React from "react";
+
+const solutions = [
+  {
+    title: "Residential Proxies",
+    desc: "Utilize our residential proxies for unparalleled reliability and anonymity.  Ideal for accessing geo-restricted content and ensuring genuine IP  addresses.",
+  },
+  {
+    title: "ISP Proxies",
+    desc: "Experience the best of both worlds with our ISP proxies. Combining the speed of  datacenter proxies and the reliability of residential proxies.",
+  },
+  {
+    title: "Datacenter Proxies",
+    desc: "Opt for our datacenter proxies for exceptional speed and  cost-effectiveness. Perfect for tasks requiring high bandwidth and rapid data scraping.",
+  },
+];
+
+const BestProxySolution = () => {
+  return (
+    <div className="">
+      <div className="max-w-[1044px] ml-24 mr-auto">
+        <p className="text-10 font-medium text-lightBlue">
+          PROXIES BUILT FOR EVERY NEED
+        </p>
+        <h2 className="text-3xl font-medium mt-4">
+          Finding the Perfect
+          <br /> Proxy Solution
+        </h2>
+        <TextSm className="text-black/70 mt-3">
+          Combine reliability and speed with the right proxies.
+        </TextSm>
+
+        <div className="flex gap-8 mt-12">
+          {solutions.map((item, index) => (
+            <React.Fragment key={item.title}>
+              <div>
+                <TextSm className="font-medium">{item.title}</TextSm>
+                <TextXs className="text-black/70 mt-2">{item.desc}</TextXs>
+              </div>
+              {index < 2 && (
+                <Image
+                  src={Divider}
+                  alt="divider"
+                  className="w-[1.81px] h-auto"
+                />
+              )}
+            </React.Fragment>
+          ))}
+        </div>
+
+        <p className="text-10 text-black/50 mt-7">
+          Experience the best of both worlds with our ISP proxies. Combining the
+          speed of datacenter proxies and the reliability of residential
+          proxies, they are perfect for versatile use cases.
+        </p>
+      </div>
+    </div>
+  );
+};
+export default BestProxySolution;

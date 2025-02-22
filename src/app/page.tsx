@@ -1,3 +1,4 @@
+import BestProxySolution from "@/modules/dashboard/BestProxySolution";
 import ExploreProxyServices from "@/modules/dashboard/ExploreProxyServices";
 import Features from "@/modules/dashboard/Features";
 import Hero from "@/modules/dashboard/Hero";
@@ -6,7 +7,7 @@ import Proxies from "@/modules/dashboard/Proxies";
 
 export default function Home() {
   return (
-    <div className="max-w-1512 mx-auto overflow-hidden">
+    <div className="max-w-full mx-auto overflow-hidden">
       <Hero />
       <div className="py-8"></div>
       <PremiumQualityProxies />
@@ -15,6 +16,9 @@ export default function Home() {
       <Proxies />
       <div className="py-24"></div>
       <ExploreProxyServices />
+      <div className="py-20"></div>
+      <BestProxySolution />
+      <div className="py-40"></div>
     </div>
   );
 }
