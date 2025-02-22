@@ -1,28 +1,34 @@
-"use client";
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import TextXs from "@/components/Typography/TextXs";
 import { cn } from "@/utils/cn";
-import React, { useEffect, useState } from "react";
+import { StaticImageData } from "next/image";
+import React from "react";
 
-interface TabGroupProps {
-  className: string;
-  tabs: Array<{
-    id: number;
-    header: string | React.ReactNode;
-    image: string;
-    // content: React.ReactNode;
-  }>;
+interface Tab {
+  id: number;
+  header: string | React.ReactNode;
+  image: StaticImageData;
+  colors: string;
 }
 
-const TabGroup = ({ tabs, className }: TabGroupProps) => {
-  const [activeTab, setActiveTab] = useState(tabs?.[0]);
+interface TabGroupProps {
+  className?: string;
+  tabs: Tab[];
+  activeTab: Tab;
+  onTabChange: (tab: any) => void;
+}
 
-  useEffect(() => {}, [tabs]);
-
+const TabGroup = ({
+  tabs,
+  className,
+  onTabChange,
+  activeTab,
+}: TabGroupProps) => {
   return (
     <div
       className={cn(
-        "flex p-1 rounded-lg gap-3",
-        "bg-lightBlue2 border border-borderBlue",
+        "flex p-1 rounded-lg gap-3 border",
+        activeTab.colors,
         className
       )}
     >
@@ -30,10 +36,10 @@ const TabGroup = ({ tabs, className }: TabGroupProps) => {
         <TextXs
           key={index}
           className={cn(
-            "px-3 py-2 rounded-md cursor-pointer text-lightBlue3 font-medium shadow-tab-shadow",
-            activeTab.id === tab.id && "bg-white text-black"
+            "px-3 py-2 rounded-md cursor-pointer font-medium shadow-tab-shadow",
+            activeTab.id === tab.id ? "bg-white text-black" : activeTab.colors
           )}
-          onClick={() => setActiveTab(tab)}
+          onClick={() => onTabChange(tab)}
         >
           {tab.header}
         </TextXs>

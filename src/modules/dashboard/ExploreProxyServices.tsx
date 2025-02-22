@@ -1,17 +1,42 @@
+"use client";
+
 import TextSm from "@/components/Typography/TextSm";
 import TabGroup from "./TabGroup";
 import Image from "next/image";
 import ProxyImage1 from "public/explore-proxies.png";
+import ProxyImage2 from "public/explore-proxies-green.png";
+import ProxyImage3 from "public/explore-proxies-red.png";
+import { useState } from "react";
+import cn from "@/utils/cn";
 
 const tabs = [
-  { id: 1, image: "", header: "Residential Proxies" },
-  { id: 2, image: "", header: "ISP Proxies" },
-  { id: 3, image: "", header: "Datacenter Proxies" },
+  {
+    id: 0,
+    image: ProxyImage1,
+    header: "Residential Proxies",
+    colors: "bg-lightBlue2 border-borderBlue text-lightBlue3",
+    containerColor: "bg-lightBlue4",
+  },
+  {
+    id: 1,
+    image: ProxyImage2,
+    header: "ISP Proxies",
+    colors: "bg-lightGreen3 border-borderGreen text-lightGreen1",
+    containerColor: "bg-lightGreen2",
+  },
+  {
+    id: 2,
+    image: ProxyImage3,
+    header: "Datacenter Proxies",
+    colors: "bg-lightRed3 border-borderRed text-lightRed1",
+    containerColor: "bg-lightRed2",
+  },
 ];
 
 const ExploreProxyServices = () => {
+  const [activeTab, setActiveTab] = useState(tabs[0]);
   return (
-    <div className="bg-lightBlue4 p-20">
+    <div className={cn("p-20", activeTab.containerColor)}>
       <div className="flex flex-col items-center">
         <p className="text-10 font-medium text-lightBlue">
           Unique Proxies, Ultimate Performance
@@ -24,10 +49,15 @@ const ExploreProxyServices = () => {
           offer.
         </TextSm>
 
-        <TabGroup className="mt-8" tabs={tabs} />
+        <TabGroup
+          className="mt-8"
+          tabs={tabs}
+          activeTab={activeTab}
+          onTabChange={setActiveTab}
+        />
       </div>
       <div className="flex items-center justify-center mt-5">
-        <Image alt="" src={ProxyImage1} quality={100} priority />
+        <Image alt="" src={activeTab.image} quality={100} priority />
       </div>
     </div>
   );
