@@ -6,7 +6,7 @@ import DatacenterIcon from "public/icons/datacenter-icon.svg";
 
 const Proxies = () => {
   return (
-    <div className="max-w-1310 mx-auto flex justify-between">
+    <div className="max-w-1310 mx-auto flex flex-col lg:flex-row justify-between">
       <div className="max-w-[358px]">
         <p className="text-10 font-medium text-lightBlue">
           Speed, Privacy, and Reach.
@@ -20,7 +20,7 @@ const Proxies = () => {
         </TextSm>
       </div>
 
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 lg:mt-0">
         <ProxyCard
           bookmark
           icon={RotatingIcon}

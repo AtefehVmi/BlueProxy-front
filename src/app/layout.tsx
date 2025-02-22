@@ -24,7 +24,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${instrumentSans.variable} antialiased`}>
-        <Header className="mt-8" />
+        <Header className="mt-8 px-3 lg:px-0" />
         <main>{children}</main>
         <Footer />
       </body>

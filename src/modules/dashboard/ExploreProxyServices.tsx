@@ -36,7 +36,7 @@ const tabs = [
 const ExploreProxyServices = () => {
   const [activeTab, setActiveTab] = useState(tabs[0]);
   return (
-    <div className={cn("p-20", activeTab.containerColor)}>
+    <div className={cn("p-5 lg:p-20", activeTab.containerColor)}>
       <div className="flex flex-col items-center">
         <p className="text-10 font-medium text-lightBlue">
           Unique Proxies, Ultimate Performance
@@ -50,7 +50,7 @@ const ExploreProxyServices = () => {
         </TextSm>
 
         <TabGroup
-          className="mt-8"
+          className="mt-8 whitespace-nowrap"
           tabs={tabs}
           activeTab={activeTab}
           onTabChange={setActiveTab}

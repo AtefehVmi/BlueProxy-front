@@ -1,9 +1,10 @@
 import Button from "@/components/Button";
 import TextXs from "@/components/Typography/TextXs";
 import GoogleIcon from "public/icons/google-icon.svg";
-import DashboardImage from "public/dashboard-image.png";
+import DashboardImage from "public/dashboard.png";
 import Image from "next/image";
 import TextureImage from "public/hero-texture.png";
+import cn from "@/utils/cn";
 
 const Hero = () => {
   return (
@@ -14,7 +15,12 @@ const Hero = () => {
         className="absolute z-0 top-8"
         quality={100}
       />
-      <div className="max-w-1404 ml-auto flex gap-6 items-center pt-16">
+      <div
+        className={cn(
+          "max-w-1404 xl:max-w-full ml-auto xl:mx-auto",
+          "flex flex-col lg:flex-row gap-6 items-center pt-16 overflow-hidden xl:overflow-visible"
+        )}
+      >
         <div className="max-w-[36.75rem] z-50">
           <h1 className="font-medium text-45">
             Your key to unrestricted
@@ -26,18 +32,27 @@ const Hero = () => {
             Power Your Success!
           </TextXs>
 
-          <div className="flex gap-6 mt-8">
+          <div className="flex gap-6 mt-8 whitespace-nowrap">
             <Button>Get connected Today</Button>
             <Button variant="secondary" RightIcon={GoogleIcon}>
               Sign in with Google
             </Button>
           </div>
         </div>
-        <div className="z-50">
+        <div className="z-50 -mr-56">
+          {/* <Image
+            src={DashboardImage}
+            quality={100}
+            priority
+            alt="dashboard image"
+          /> */}
           <Image
             src={DashboardImage}
             quality={100}
             priority
+            width={1020}
+            height={900}
+            className="border p-3 rounded-lg border-border-grey-4 bg-grey5/70"
             alt="dashboard image"
           />
         </div>

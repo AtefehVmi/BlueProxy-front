@@ -41,7 +41,7 @@ const BusinessProxyUsage = () => {
         </TextSm>
 
         <div className="mt-10">
-          <div className="flex gap-23">
+          <div className="flex flex-wrap md:flex-nowrap gap-23">
             {firstRow.map((item) => (
               <div
                 key={item.title}
@@ -55,7 +55,7 @@ const BusinessProxyUsage = () => {
               </div>
             ))}
           </div>
-          <div className="flex gap-23 mt-6 mx-[67px]">
+          <div className="flex flex-wrap md:flex-nowrap gap-23 mt-6 lg:mx-[67px]">
             {secondRow.map((item) => (
               <div
                 key={item.title}

@@ -22,7 +22,7 @@ const solutions = [
 const BestProxySolution = () => {
   return (
     <div className="max-w-1512 mx-auto">
-      <div className="max-w-[1044px] ml-24 mr-auto">
+      <div className="max-w-[1044px] md:ml-24 md:mr-auto">
         <p className="text-10 font-medium text-lightBlue">
           PROXIES BUILT FOR EVERY NEED
         </p>

@@ -1,5 +1,6 @@
 import TextSm from "@/components/Typography/TextSm";
 import TextXs from "@/components/Typography/TextXs";
+import cn from "@/utils/cn";
 import Image from "next/image";
 import ArrowDown from "public/arrow-down.png";
 import GlobeImage from "public/globe.png";
@@ -23,8 +24,17 @@ const PremiumQualityProxies = () => {
       <div className="py-5"></div>
 
       <div className="flex relative">
-        <Image quality={100} src={GlobeImage} alt="globe" />
-        <div className="max-w-[402px] absolute left-[57%] top-[18%]">
+        <Image
+          quality={100}
+          src={GlobeImage}
+          alt="globe"
+          className="mb-80 md:mb-0 ml-20"
+        />
+        <div
+          className={cn(
+            "max-w-[402px] absolute left-0 sm:left-1/4 lg:left-[57%] top-[40%] md:top-[18%]"
+          )}
+        >
           <p className="text-10 font-medium text-lightBlue">
             PREMIUM QUALITY PROXIES
           </p>

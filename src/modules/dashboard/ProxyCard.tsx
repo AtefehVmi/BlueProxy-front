@@ -28,7 +28,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
   return (
     <div
       className={cn(
-        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 max-w-[269px]"
+        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 lg:max-w-[269px]"
       )}
     >
       {bookmark && (

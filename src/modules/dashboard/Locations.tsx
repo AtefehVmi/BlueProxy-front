@@ -25,7 +25,7 @@ const Locations = () => {
         Popular Proxy Locations
       </h2>
 
-      <div className="grid grid-cols-6 gap-[22px] mt-9">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-[22px] mt-9">
         {locations.map((item) => (
           <div
             key={item.name}

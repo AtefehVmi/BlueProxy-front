@@ -20,15 +20,15 @@ const services = [
 
 const Footer = () => {
   return (
-    <div className={cn("border-t rounded border-border-gray-3")}>
-      <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex justify-between items-start">
+    <div className={cn("border-t rounded border-border-gray-3 px-3 lg:px-0")}>
+      <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex flex-col md:flex-row justify-between items-start">
         <div>
           <Image src={Logo} alt="" />
           <TextSm className="mt-3 text-black/70">
             Gain a competitive edge with our high-performing residential
             proxies.
           </TextSm>
-          <div className="mt-20 flex items-center gap-7">
+          <div className="mt-10 lg:mt-20 flex items-center gap-7">
             <TextXs className="text-lightBlue font-medium">
               NEED LARGER QUANTITIES?
             </TextXs>
@@ -40,7 +40,7 @@ const Footer = () => {
           </p>
         </div>
 
-        <div className="flex gap-[71px]">
+        <div className="flex gap-[71px] mt-10 lg:mt-0">
           <div>
             <TextSm className="font-medium mb-5">Services</TextSm>
             <div className="flex flex-col gap-2.5">
