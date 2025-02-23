@@ -7,6 +7,30 @@ import Hero from "@/modules/dashboard/Hero";
 import Locations from "@/modules/dashboard/Locations";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "BeyondProxy",
+  description:
+    "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
+  viewport:
+    "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
+  robots: "index",
+  openGraph: {
+    title: "BeyondProxy",
+    description:
+      "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
+    images: ["/meta-logo.png"],
+    url: "https://beyondproxy.io",
+  },
+  twitter: {
+    card: "summary",
+    title: "BeyondProxy",
+    description:
+      "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
+    images: ["/meta-logo.png"],
+  },
+};
 
 export default function Home() {
   return (
