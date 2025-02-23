@@ -21,7 +21,7 @@ const Hero = () => {
           "flex flex-col lg:flex-row gap-6 items-center pt-16 overflow-hidden xl:overflow-visible"
         )}
       >
-        <div className="max-w-[36.75rem] z-50">
+        <div className="max-w-[36.75rem] z-10 text-center lg:text-left">
           <h1 className="font-medium text-45">
             Your key to unrestricted
             <br /> internet access
@@ -32,20 +32,14 @@ const Hero = () => {
             Power Your Success!
           </TextXs>
 
-          <div className="flex gap-6 mt-8 whitespace-nowrap">
+          <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-6 mt-8 whitespace-nowrap">
             <Button>Get connected Today</Button>
             <Button variant="secondary" RightIcon={GoogleIcon}>
               Sign in with Google
             </Button>
           </div>
         </div>
-        <div className="z-50 -mr-56">
-          {/* <Image
-            src={DashboardImage}
-            quality={100}
-            priority
-            alt="dashboard image"
-          /> */}
+        <div className="z-10 lg:-mr-56">
           <Image
             src={DashboardImage}
             quality={100}

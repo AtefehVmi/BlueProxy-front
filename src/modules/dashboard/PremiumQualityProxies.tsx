@@ -13,7 +13,7 @@ const features = [
 
 const PremiumQualityProxies = () => {
   return (
-    <div className="max-w-1404 mx-auto">
+    <div className="max-w-1404 mx-auto mb-40 md:mb-0">
       <div>
         <TextSm className="text-center">With Premium Quality Proxies</TextSm>
         <div className="mt-12 flex items-center justify-center">
@@ -28,11 +28,12 @@ const PremiumQualityProxies = () => {
           quality={100}
           src={GlobeImage}
           alt="globe"
-          className="mb-80 md:mb-0 ml-20"
+          className="mb-80 lg:mb-0 ml-10 sm:ml-20 md:ml-36 lg:ml-20"
         />
         <div
           className={cn(
-            "max-w-[402px] absolute left-0 sm:left-1/4 lg:left-[57%] top-[40%] md:top-[18%]"
+            "max-w-[402px] absolute left-0 sm:left-1/4 lg:left-[57%] top-[40%] lg:top-[18%]",
+            "text-center lg:text-left"
           )}
         >
           <p className="text-10 font-medium text-lightBlue">
@@ -49,7 +50,7 @@ const PremiumQualityProxies = () => {
               solutions. Explore the many use cases we support below.
             </TextSm>
           </div>
-          <ul className="flex gap-2 mt-6">
+          <ul className="flex flex-wrap gap-2 mt-6">
             {features.map((item) => (
               <li className="p-3 rounded-lg bg-grey" key={item}>
                 <TextXs className="font-medium whitespace-nowrap cursor-pointer hover:text-lightBlue">

@@ -37,7 +37,7 @@ const ExploreProxyServices = () => {
   const [activeTab, setActiveTab] = useState(tabs[0]);
   return (
     <div className={cn("p-5 lg:p-20", activeTab.containerColor)}>
-      <div className="flex flex-col items-center">
+      <div className="flex flex-col items-center text-center px-3 sm:px-0">
         <p className="text-10 font-medium text-lightBlue">
           Unique Proxies, Ultimate Performance
         </p>
@@ -56,7 +56,7 @@ const ExploreProxyServices = () => {
           onTabChange={setActiveTab}
         />
       </div>
-      <div className="flex items-center justify-center mt-5">
+      <div className="flex items-center justify-center mt-5 px-3 md:px-0">
         <Image alt="" src={activeTab.image} quality={100} priority />
       </div>
     </div>

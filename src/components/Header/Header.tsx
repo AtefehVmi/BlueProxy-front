@@ -1,13 +1,22 @@
+"use client";
+
 import cn from "@/utils/cn";
 import Image from "next/image";
 import Link from "next/link";
 import LogoIcon from "public/logo.svg";
 import ChevronIcon from "public/icons/chevron-down.svg";
+import MenuIcon from "public/icons/menu-icon.svg";
 import style from "./Header.module.css";
 import Button from "../Button";
+import { useScreenContext } from "@/contexts/ScreenContext";
+import { useState } from "react";
+import HamburgerMenu from "./HamburgerMenu";
 
 const Header = ({ className }: { className?: string }) => {
-  return (
+  const { isDesktopScreen } = useScreenContext();
+  const [openMenu, setOpenMenu] = useState(false);
+
+  return isDesktopScreen ? (
     <header className={cn("z-40 m-auto w-full", className)}>
       <div className="mx-auto max-w-1310 flex items-center justify-between">
         <Link href={""}>
@@ -48,6 +57,21 @@ const Header = ({ className }: { className?: string }) => {
           <Button variant="secondary">Register</Button>
         </div>
       </div>
+    </header>
+  ) : (
+    <header
+      className={cn(
+        "z-20 mx-auto w-full px-3 py-5 relative",
+        "flex items-center justify-between"
+      )}
+    >
+      <Link href={""}>
+        <Image src={LogoIcon} alt="logo" />
+      </Link>
+      <button onClick={() => setOpenMenu(!openMenu)}>
+        <Image className="cursor-pointer" src={MenuIcon} alt="menu" />
+      </button>
+      {openMenu && <HamburgerMenu setCloseMenu={() => setOpenMenu(false)} />}
     </header>
   );
 };

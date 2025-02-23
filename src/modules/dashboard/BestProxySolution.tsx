@@ -22,7 +22,7 @@ const solutions = [
 const BestProxySolution = () => {
   return (
     <div className="max-w-1512 mx-auto">
-      <div className="max-w-[1044px] md:ml-24 md:mr-auto">
+      <div className="max-w-[1044px] xl:ml-24 2xl:mx-auto text-center lg:text-left">
         <p className="text-10 font-medium text-lightBlue">
           PROXIES BUILT FOR EVERY NEED
         </p>
@@ -34,7 +34,7 @@ const BestProxySolution = () => {
           Combine reliability and speed with the right proxies.
         </TextSm>
 
-        <div className="flex gap-8 mt-12">
+        <div className="flex gap-2 sm:gap-8 mt-12">
           {solutions.map((item, index) => (
             <React.Fragment key={item.title}>
               <div>

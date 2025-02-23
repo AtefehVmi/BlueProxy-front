@@ -40,14 +40,14 @@ const BusinessProxyUsage = () => {
           Tailored use cases for projects of any size and scope
         </TextSm>
 
-        <div className="mt-10">
-          <div className="flex flex-wrap md:flex-nowrap gap-23">
+        <div className="mt-10 overflow-auto lg:overflow-visible">
+          <div className="flex gap-23">
             {firstRow.map((item) => (
               <div
                 key={item.title}
                 className={cn(
                   "rounded-md border border-border-gray shadow-feature-card backdrop-blur",
-                  "flex items-center px-3 py-2 gap-3 whitespace-nowrap"
+                  "flex items-center min-w-fit px-3 py-2 gap-3 whitespace-nowrap"
                 )}
               >
                 <Image src={item.icon} alt="" />
@@ -55,12 +55,12 @@ const BusinessProxyUsage = () => {
               </div>
             ))}
           </div>
-          <div className="flex flex-wrap md:flex-nowrap gap-23 mt-6 lg:mx-[67px]">
+          <div className="flex gap-23 mt-6 lg:mx-[67px]">
             {secondRow.map((item) => (
               <div
                 key={item.title}
                 className={cn(
-                  "rounded-md border border-border-gray shadow-feature-card backdrop-blur",
+                  "rounded-md border min-w-fit border-border-gray shadow-feature-card backdrop-blur",
                   "flex items-center px-3 py-2 gap-3 whitespace-nowrap"
                 )}
               >
@@ -69,11 +69,10 @@ const BusinessProxyUsage = () => {
               </div>
             ))}
           </div>
-
-          <p className="text-10 font-medium text-lightBlue mt-4 text-center">
-            AND MORE ...
-          </p>
         </div>
+        <p className="text-10 font-medium text-lightBlue mt-4 text-center">
+          AND MORE ...
+        </p>
       </div>
     </div>
   );

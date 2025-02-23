@@ -3,6 +3,7 @@ import { Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer";
+import { ScreenProvider } from "../contexts/ScreenContext";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -24,9 +25,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${instrumentSans.variable} antialiased`}>
-        <Header className="mt-8 px-3 lg:px-0" />
-        <main>{children}</main>
-        <Footer />
+        <ScreenProvider>
+          <Header className="mt-8 px-3 lg:px-0" />
+          <main>{children}</main>
+          <Footer />
+        </ScreenProvider>
       </body>
     </html>
   );
