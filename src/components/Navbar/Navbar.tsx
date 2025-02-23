@@ -6,13 +6,13 @@ import Link from "next/link";
 import LogoIcon from "public/logo.svg";
 import ChevronIcon from "public/icons/chevron-down.svg";
 import MenuIcon from "public/icons/menu-icon.svg";
-import style from "./Header.module.css";
+import style from "./Navbar.module.css";
 import Button from "../Button";
 import { useScreenContext } from "@/contexts/ScreenContext";
 import { useState } from "react";
 import HamburgerMenu from "./HamburgerMenu";
 
-const Header = ({ className }: { className?: string }) => {
+const Navbar = ({ className }: { className?: string }) => {
   const { isDesktopScreen } = useScreenContext();
   const [openMenu, setOpenMenu] = useState(false);
 
@@ -75,4 +75,4 @@ const Header = ({ className }: { className?: string }) => {
     </header>
   );
 };
-export default Header;
+export default Navbar;

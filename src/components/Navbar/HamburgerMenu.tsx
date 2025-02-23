@@ -56,7 +56,7 @@ const HamburgerMenu: React.FC<HamburgerMenuProps> = ({ setCloseMenu }) => {
         <Button className="w-1/2">Login</Button>
         <Button className="w-1/2" variant="secondary">
           Register
-        </Button>{" "}
+        </Button>
       </div>
     </div>
   );
