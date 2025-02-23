@@ -50,7 +50,7 @@ const PremiumQualityProxies = () => {
               solutions. Explore the many use cases we support below.
             </TextSm>
           </div>
-          <ul className="flex flex-wrap gap-2 mt-6">
+          <ul className="flex flex-wrap md:flex-nowrap gap-2 mt-6">
             {features.map((item) => (
               <li className="p-3 rounded-lg bg-grey" key={item}>
                 <TextXs className="font-medium whitespace-nowrap cursor-pointer hover:text-lightBlue">
