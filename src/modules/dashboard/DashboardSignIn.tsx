@@ -9,7 +9,10 @@ const DashboardSignIn = () => {
   return (
     <div className="max-w-1512 mx-auto relative mb-60 lg:mb-0">
       <Image src={DashboardImage} alt="" priority quality={100} />
-      <div className="absolute z-40 top-3/4 left-0 md:left-[29%]">
+      <div
+        id="contactus"
+        className="absolute z-40 top-3/4 left-0 md:left-[10%] lg:left-[29%]"
+      >
         <p className="text-10 font-medium text-center text-lightBlue">
           STREAMLINE YOUR PROXY MANAGEMENT
         </p>

@@ -21,7 +21,7 @@ const locations = [
 
 const Locations = () => {
   return (
-    <div className="max-w-[982px] mx-auto">
+    <div id="locations" className="max-w-[982px] mx-auto">
       <h2 className="text-3xl text-center font-medium">
         Popular Proxy Locations
       </h2>

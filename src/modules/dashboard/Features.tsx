@@ -24,7 +24,9 @@ const Features = () => {
             quality={100}
             className="z-50 absolute -top-28 left-14"
           />
-          <p className="text-3xl font-medium z-10">The best for a reason</p>
+          <p className="text-2xl sm:text-3xl font-medium z-10">
+            The best for a reason
+          </p>
         </div>
 
         <div className="mt-16 z-50 max-w-1310 mx-auto grid grid-cols-1 lg:grid-cols-4 gap-9">

@@ -27,7 +27,7 @@ const TabGroup = ({
   return (
     <div
       className={cn(
-        "flex p-1 rounded-lg gap-3 border",
+        "flex p-1 rounded-lg gap-3 border overflow-auto w-full sm:w-fit",
         activeTab.colors,
         className
       )}
