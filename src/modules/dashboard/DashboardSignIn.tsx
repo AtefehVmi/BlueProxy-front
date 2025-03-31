@@ -1,6 +1,7 @@
 import Button from "@/components/Button";
 import TextSm from "@/components/Typography/TextSm";
 import Image from "next/image";
+import Link from "next/link";
 import DashboardImage from "public/bottom-dashboard.png";
 import ChevronIcon from "public/icons/chevron-right.svg";
 
@@ -20,7 +21,9 @@ const DashboardSignIn = () => {
           configuration, tracking, and automation.
         </TextSm>
         <div className="flex justify-center items-center mt-8">
-          <Button RightIcon={ChevronIcon}>Sign in Now</Button>
+          <Link href={"https://dashboard.beyondproxy.io"}>
+            <Button RightIcon={ChevronIcon}>Sign in Now</Button>
+          </Link>
         </div>
       </div>
     </div>

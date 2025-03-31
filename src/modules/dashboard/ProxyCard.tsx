@@ -5,6 +5,7 @@ import cn from "@/utils/cn";
 import Image from "next/image";
 import React from "react";
 import BookmarkImage from "public/proxy-tag.png";
+import Link from "next/link";
 
 interface ProxyCardProps {
   icon: string;
@@ -68,9 +69,11 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
         </div>
       </div>
 
-      <p className="text-10 font-medium text-grey3 mt-2.5">{desc}</p>
+      <p className="text-xs font-medium text-grey3 mt-2.5">{desc}</p>
 
-      <Button className="mt-3 w-full">Self-Checkout</Button>
+      <Link href={"https://dashboard.beyondproxy.io"}>
+        <Button className="mt-3 w-full">Self-Checkout</Button>
+      </Link>
 
       <div className="mt-3">
         <TextXs className="font-medium text-grey3">Use Cases</TextXs>

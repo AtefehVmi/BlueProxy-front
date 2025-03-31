@@ -19,7 +19,7 @@ const Header = ({ className }: { className?: string }) => {
             <li className={cn("relative group", style.li)}>
               <div
                 className={cn(
-                  "text-xs font-normal text-black/70 hover:text-black",
+                  "text-sm font-normal text-black hover:text-black/70",
                   "flex gap-1.5 items-center"
                 )}
               >
@@ -31,21 +31,25 @@ const Header = ({ className }: { className?: string }) => {
                 />
               </div>
             </li>
-            <li className="text-xs font-normal text-black/70 cursor-pointer hover:text-black">
+            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
               <a href="#pricing">Pricing</a>
             </li>
-            <li className="text-xs font-normal text-black/70 cursor-pointer hover:text-black">
+            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
               <a href="#locations">Locations</a>
             </li>
-            <li className="text-xs font-normal text-black/70 cursor-pointer hover:text-black">
+            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
               <a href="#contactus">Contact Us</a>
             </li>
           </ul>
         </nav>
 
         <div className="flex gap-6">
-          <Button>Login</Button>
-          <Button variant="secondary">Register</Button>
+          <Link href={"https://dashboard.beyondproxy.io"}>
+            <Button>Login</Button>
+          </Link>
+          <Link href={"https://dashboard.beyondproxy.io"}>
+            <Button variant="secondary">Register</Button>
+          </Link>
         </div>
       </div>
     </header>

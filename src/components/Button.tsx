@@ -41,7 +41,7 @@ const Button = ({
   ...props
 }: PropsType) => {
   const baseStyle =
-    "flex items-center justify-center gap-2.5 text-center px-3.5 text-xs leading-4 font-medium disabled:cursor-not-allowed";
+    "flex items-center justify-center gap-2.5 text-center px-3.5 text-sm leading-4 font-medium disabled:cursor-not-allowed";
 
   const variantStyle = cn(
     variant === "primary" &&

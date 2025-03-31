@@ -32,7 +32,9 @@ const Footer = () => {
             <TextXs className="text-lightBlue font-medium">
               NEED LARGER QUANTITIES?
             </TextXs>
-            <Button variant="secondary">Chat with an agent</Button>
+            <Link href={"https://t.me/beyondproxysupport"} target="_blank">
+              <Button variant="secondary">Chat with an agent</Button>
+            </Link>
           </div>
           <p className="text-10 mt-5 text-black/50">
             Our specialised proxy team of experts are always available to help

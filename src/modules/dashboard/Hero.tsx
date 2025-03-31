@@ -5,6 +5,7 @@ import DashboardImage from "public/dashboard.png";
 import Image from "next/image";
 import TextureImage from "public/hero-texture.png";
 import cn from "@/utils/cn";
+import Link from "next/link";
 
 const Hero = () => {
   return (
@@ -33,10 +34,14 @@ const Hero = () => {
           </TextXs>
 
           <div className="flex gap-6 mt-8 whitespace-nowrap">
-            <Button>Get connected Today</Button>
-            <Button variant="secondary" RightIcon={GoogleIcon}>
-              Sign in with Google
-            </Button>
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button>Get connected Today</Button>
+            </Link>
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button variant="secondary" RightIcon={GoogleIcon}>
+                Sign in with Google
+              </Button>
+            </Link>
           </div>
         </div>
         <div className="z-50 -mr-56">
