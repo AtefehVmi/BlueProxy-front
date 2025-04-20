@@ -31,8 +31,8 @@ const Locations = () => {
           <div
             key={item.name}
             className={cn(
-              "rounded-lg border border-border-gray shadow-feature-card backdrop-blur",
-              "p-3 bg-white/60 flex flex-col items-center"
+              "rounded-lg border border-border-gray dark:border-border-gray/15 shadow-feature-card backdrop-blur",
+              "p-3 bg-white/60 dark:bg-dark-200 flex flex-col items-center"
             )}
           >
             <Image
@@ -43,7 +43,9 @@ const Locations = () => {
               height={36}
             />
             <TextSm className="font-medium mt-3">{item.name}</TextSm>
-            <TextXs className="text-black/70 mt-2">{item.number}</TextXs>
+            <TextXs className="text-black/70 dark:text-white/70 mt-2">
+              {item.number}
+            </TextXs>
           </div>
         ))}
       </div>

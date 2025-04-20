@@ -24,7 +24,7 @@ const Footer = () => {
       <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex flex-col md:flex-row justify-between items-start">
         <div>
           <Image src={Logo} alt="" />
-          <TextSm className="mt-3 text-black/70">
+          <TextSm className="mt-3 text-black/70 dark:text-white/70">
             Gain a competitive edge with our high-performing residential
             proxies.
           </TextSm>
@@ -36,7 +36,7 @@ const Footer = () => {
               <Button variant="secondary">Chat with an agent</Button>
             </Link>
           </div>
-          <p className="text-10 mt-5 text-black/50">
+          <p className="text-10 mt-5 text-black/50 dark:text-white/50">
             Our specialised proxy team of experts are always available to help
             you find the right solution for any project.
           </p>
@@ -48,7 +48,7 @@ const Footer = () => {
             <div className="flex flex-col gap-2.5">
               {services.map((item) => (
                 <Link className="" href={item.href} key={item.name}>
-                  <TextSm className="text-black/70 hover:text-black">
+                  <TextSm className="text-black/70 dark:text-white/70 dark:hover:text-white hover:text-black">
                     {item.name}
                   </TextSm>
                 </Link>
@@ -57,11 +57,11 @@ const Footer = () => {
           </div>
 
           <div>
-            <TextSm className="font-medium mb-5">Services</TextSm>
+            <TextSm className="font-medium mb-5">Navigation</TextSm>
             <div className="flex flex-col gap-2.5">
               {navigation.map((item) => (
                 <Link href={item.href} key={item.name}>
-                  <TextSm className="text-black/70 hover:text-black">
+                  <TextSm className="text-black/70 dark:text-white/70 dark:hover:text-white hover:text-black">
                     {item.name}
                   </TextSm>
                 </Link>

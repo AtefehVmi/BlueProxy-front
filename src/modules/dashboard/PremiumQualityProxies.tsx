@@ -52,7 +52,10 @@ const PremiumQualityProxies = () => {
           </div>
           <ul className="flex flex-wrap md:flex-nowrap gap-2 mt-6">
             {features.map((item) => (
-              <li className="p-3 rounded-lg bg-grey" key={item}>
+              <li
+                className="p-3 rounded-lg bg-grey dark:bg-dark-200"
+                key={item}
+              >
                 <TextXs className="font-medium whitespace-nowrap cursor-pointer hover:text-lightBlue">
                   {item}
                 </TextXs>

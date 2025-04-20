@@ -7,6 +7,11 @@
   --foreground: #171717;
 }
 
+.dark {
+  --foreground: #ffffff;
+  --background: #0b0b0b;
+}
+
 body {
   color: var(--foreground);
   background: var(--background);

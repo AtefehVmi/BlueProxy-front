@@ -11,6 +11,7 @@ import Button from "../Button";
 import { useScreenContext } from "@/contexts/ScreenContext";
 import { useState } from "react";
 import HamburgerMenu from "./HamburgerMenu";
+import ThemeToggle from "../ThemeToggle";
 
 const Navbar = ({ className }: { className?: string }) => {
   const { isDesktopScreen } = useScreenContext();
@@ -24,12 +25,17 @@ const Navbar = ({ className }: { className?: string }) => {
         </Link>
 
         <nav>
-          <ul className="flex gap-7 whitespace-nowrap">
+          <ul
+            className={cn(
+              "flex gap-7 whitespace-nowrap",
+              " *:dark:text-white/70"
+            )}
+          >
             <li className={cn("relative group", style.li)}>
               <div
                 className={cn(
-                  "text-sm font-normal text-black hover:text-black/70",
-                  "flex gap-1.5 items-center"
+                  "text-sm font-normal",
+                  "flex gap-1.5 items-center hover:text-black/70 dark:hover:text-white"
                 )}
               >
                 <p className="cursor-pointer"> Products</p>
@@ -40,13 +46,13 @@ const Navbar = ({ className }: { className?: string }) => {
                 />
               </div>
             </li>
-            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
+            <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
               <a href="#pricing">Pricing</a>
             </li>
-            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
+            <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
               <a href="#locations">Locations</a>
             </li>
-            <li className="text-sm font-normal text-black cursor-pointer hover:text-black/70">
+            <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
               <a href="#contactus">Contact Us</a>
             </li>
           </ul>
@@ -59,6 +65,7 @@ const Navbar = ({ className }: { className?: string }) => {
           <Link href={"https://dashboard.beyondproxy.io"}>
             <Button variant="secondary">Register</Button>
           </Link>
+          <ThemeToggle />
         </div>
       </div>
     </header>

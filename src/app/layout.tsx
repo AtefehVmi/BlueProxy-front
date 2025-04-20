@@ -4,6 +4,7 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import { ScreenProvider } from "../contexts/ScreenContext";
 import Navbar from "@/components/Navbar/Navbar";
+import { Providers } from "./providers";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -46,11 +47,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${instrumentSans.variable} antialiased`}>
-        <ScreenProvider>
-          <Navbar className="mt-8 px-3 lg:px-0" />
-          <main>{children}</main>
-          <Footer />
-        </ScreenProvider>
+        <Providers>
+          <ScreenProvider>
+            <Navbar className="mt-8 px-3 lg:px-0" />
+            <main>{children}</main>
+            <Footer />
+          </ScreenProvider>
+        </Providers>
       </body>
     </html>
   );

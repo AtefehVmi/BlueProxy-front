@@ -17,7 +17,7 @@ const Proxies = () => {
         <h2 className="text-3xl font-medium mt-4">
           Secure, Fast, and Reliable Proxy Solutions
         </h2>
-        <TextSm className="text-black/70 mt-3">
+        <TextSm className="text-black/70 dark:text-white/70 mt-3">
           Empowering your digital needs with seamless, anonymous access to the
           web.
         </TextSm>

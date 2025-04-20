@@ -36,7 +36,7 @@ const BusinessProxyUsage = () => {
         <h2 className="text-3xl font-medium text-center">
           How Businesses Leverage Our Proxies
         </h2>
-        <TextSm className="mt-3 text-black/70 text-center">
+        <TextSm className="mt-3 text-black/70 dark:text-white/70 text-center">
           Tailored use cases for projects of any size and scope
         </TextSm>
 
@@ -46,8 +46,8 @@ const BusinessProxyUsage = () => {
               <div
                 key={item.title}
                 className={cn(
-                  "rounded-md border border-border-gray shadow-feature-card backdrop-blur",
-                  "flex items-center min-w-fit px-3 py-2 gap-3 whitespace-nowrap"
+                  "rounded-md dark:bg-dark-200 border border-border-gray dark:border-border-gray/15",
+                  "flex items-center min-w-fit px-3 py-2 gap-3 whitespace-nowrap  shadow-feature-card backdrop-blur"
                 )}
               >
                 <Image src={item.icon} alt="" />
@@ -60,8 +60,8 @@ const BusinessProxyUsage = () => {
               <div
                 key={item.title}
                 className={cn(
-                  "rounded-md border min-w-fit border-border-gray shadow-feature-card backdrop-blur",
-                  "flex items-center px-3 py-2 gap-3 whitespace-nowrap"
+                  "rounded-md dark:bg-dark-200 border min-w-fit border-border-gray dark:border-border-gray/15",
+                  "flex items-center px-3 py-2 gap-3 whitespace-nowrap shadow-feature-card backdrop-blur"
                 )}
               >
                 <Image src={item.icon} alt="" />

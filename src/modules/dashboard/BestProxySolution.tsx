@@ -30,7 +30,7 @@ const BestProxySolution = () => {
           Finding the Perfect
           <br /> Proxy Solution
         </h2>
-        <TextSm className="text-black/70 mt-3">
+        <TextSm className="text-black/70 dark:text-white/70 mt-3">
           Combine reliability and speed with the right proxies.
         </TextSm>
 
@@ -39,7 +39,9 @@ const BestProxySolution = () => {
             <React.Fragment key={item.title}>
               <div>
                 <TextSm className="font-medium">{item.title}</TextSm>
-                <TextXs className="text-black/70 mt-2">{item.desc}</TextXs>
+                <TextXs className="text-black/70 dark:text-white/70 mt-2">
+                  {item.desc}
+                </TextXs>
               </div>
               {index < 2 && (
                 <Image
@@ -52,7 +54,7 @@ const BestProxySolution = () => {
           ))}
         </div>
 
-        <p className="text-10 text-black/50 mt-7">
+        <p className="text-10 text-black/50 dark:text-white/50 mt-7">
           Experience the best of both worlds with our ISP proxies. Combining the
           speed of datacenter proxies and the reliability of residential
           proxies, they are perfect for versatile use cases.

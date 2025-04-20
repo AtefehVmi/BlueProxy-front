@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 export default {
+  darkMode: "class",
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -40,6 +41,22 @@ export default {
         lightRed3: "#F9E7ED",
         lightRed1: "#E599B3",
         lightRed2: "#FCF3F6",
+        dark: {
+          200: "#1F1F1F",
+          300: "#2B2B2B",
+          DEFAULT: "#0B0B0B",
+        },
+        border: {
+          "dark-200": "#353535",
+          "dark-300": "#404040",
+          "dark-400": "#313131",
+          "dark-500": "#2A2A2A",
+          "dark-600": "#2D2D2D",
+        },
+        primary: {
+          dark: "#1290FF",
+        },
+        button: { "dark-1": "#111621", "dark-2": "#EDEDED" },
       },
       maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
       boxShadow: {
@@ -52,6 +69,8 @@ export default {
           "0px 8px 3.4px -6px #8A8A8A80, 0px 1px 0px 0px #0D121B, 0px 1px 0px 0px #283552",
         "tag-border": "0px 2px 2px -2px #DDDDDD52",
         "tab-shadow": "0px 7px 1.5px -6px #D6D6D62B",
+        "dark-button":
+          "0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #FFFFFF, 0px 4px 4.4px 0px #242424",
       },
       backgroundImage: {
         "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",

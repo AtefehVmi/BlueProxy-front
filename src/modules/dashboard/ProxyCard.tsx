@@ -29,7 +29,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
   return (
     <div
       className={cn(
-        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 lg:max-w-[269px]"
+        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 dark:border-border-dark-400 lg:max-w-[269px]"
       )}
     >
       {bookmark && (
@@ -45,7 +45,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
       <div className="flex items-center gap-2.5">
         <span
           className={cn(
-            "rounded h-7 w-7 bg-darkBlue shadow-feature-card-icon",
+            "rounded h-7 w-7 bg-darkBlue shadow-feature-card-icon dark:shadow-button",
             "flex items-center justify-center"
           )}
         >
@@ -62,7 +62,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
           <span className="font-medium text-13 text-grey3">/month</span>
         </div>
 
-        <div className="py-1 px-2 border border-border-gray-2 rounded-2xl shadow-tag-border">
+        <div className="py-1 px-2 border dark:bg-dark-200 border-border-gray-2 dark:border-border-dark-500 rounded-2xl shadow-tag-border">
           <p className="text-[8px] leading-3 font-medium text-lightBlue">
             STARTS AT{startAt}
           </p>
@@ -80,7 +80,10 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
         <div className="mt-2 flex gap-2">
           {useCases.map((item) => (
             <div
-              className={cn("rounded p-2 bg-grey", "font-medium text-10")}
+              className={cn(
+                "rounded p-2 bg-grey dark:bg-dark-200",
+                "font-medium text-10"
+              )}
               key={item}
             >
               {item}

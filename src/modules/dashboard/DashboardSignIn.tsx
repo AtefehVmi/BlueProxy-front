@@ -19,7 +19,7 @@ const DashboardSignIn = () => {
         <h2 className="text-3xl text-center font-medium mt-4">
           A Refreshed, Easy-to-Use Dashboard
         </h2>
-        <TextSm className="text-black/70 text-center mt-3">
+        <TextSm className="text-black/70 dark:text-white/70 text-center mt-3">
           Experience a fresh, modern interface designed to simplify
           configuration, tracking, and automation.
         </TextSm>

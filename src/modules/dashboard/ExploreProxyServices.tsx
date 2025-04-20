@@ -14,21 +14,22 @@ const tabs = [
     id: 0,
     image: ProxyImage1,
     header: "Residential Proxies",
-    colors: "bg-lightBlue2 border-borderBlue text-lightBlue3",
+    colors: "bg-lightBlue2 dark:bg-dark-200 border-borderBlue text-lightBlue3",
     containerColor: "bg-lightBlue4",
   },
   {
     id: 1,
     image: ProxyImage2,
     header: "ISP Proxies",
-    colors: "bg-lightGreen3 border-borderGreen text-lightGreen1",
+    colors:
+      "bg-lightGreen3 dark:bg-dark-200 border-borderGreen text-lightGreen1",
     containerColor: "bg-lightGreen2",
   },
   {
     id: 2,
     image: ProxyImage3,
     header: "Datacenter Proxies",
-    colors: "bg-lightRed3 border-borderRed text-lightRed1",
+    colors: "bg-lightRed3 dark:bg-dark-200 border-borderRed text-lightRed1",
     containerColor: "bg-lightRed2",
   },
 ];
@@ -36,7 +37,9 @@ const tabs = [
 const ExploreProxyServices = () => {
   const [activeTab, setActiveTab] = useState(tabs[0]);
   return (
-    <div className={cn("p-5 lg:p-20", activeTab.containerColor)}>
+    <div
+      className={cn("p-5 lg:p-20 dark:bg-dark-200", activeTab.containerColor)}
+    >
       <div className="flex flex-col items-center text-center px-3 sm:px-0">
         <p className="text-10 font-medium text-lightBlue">
           Unique Proxies, Ultimate Performance
@@ -44,7 +47,7 @@ const ExploreProxyServices = () => {
         <h2 className="text-3xl font-medium mt-4">
           Explore Our Proxy Services
         </h2>
-        <TextSm className="text-black/70 mt-3">
+        <TextSm className="text-black/70 dark:text-white/70 mt-3">
           Discover the unique features and benefits of each proxy solution we
           offer.
         </TextSm>

@@ -27,7 +27,7 @@ const TabGroup = ({
   return (
     <div
       className={cn(
-        "flex p-1 rounded-lg gap-3 border overflow-auto w-full sm:w-fit",
+        "flex p-1 rounded-lg gap-3 border dark:border-border-dark-600 overflow-auto w-full sm:w-fit",
         activeTab.colors,
         className
       )}
@@ -36,8 +36,10 @@ const TabGroup = ({
         <TextXs
           key={index}
           className={cn(
-            "px-3 py-2 rounded-md cursor-pointer font-medium shadow-tab-shadow",
-            activeTab.id === tab.id ? "bg-white text-black" : activeTab.colors
+            "px-3 py-2 rounded-md cursor-pointer font-medium shadow-tab-shadow dark:shadow-none",
+            activeTab.id === tab.id
+              ? "bg-white dark:bg-dark text-black dark:text-white"
+              : activeTab.colors
           )}
           onClick={() => onTabChange(tab)}
         >
