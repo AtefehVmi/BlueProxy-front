@@ -1,9 +1,13 @@
+"use client";
+
 import TextSm from "@/components/Typography/TextSm";
 import TextXs from "@/components/Typography/TextXs";
 import cn from "@/utils/cn";
 import Image from "next/image";
 import ArrowDown from "public/arrow-down.png";
 import GlobeImage from "public/globe.png";
+import DarkGlobeImage from "public/globe-dark.png";
+import { useTheme } from "next-themes";
 
 const features = [
   "90M+ Residential IPs",
@@ -12,6 +16,8 @@ const features = [
 ];
 
 const PremiumQualityProxies = () => {
+  const { theme } = useTheme();
+
   return (
     <div className="max-w-1404 mx-auto mb-40 md:mb-0">
       <div>
@@ -26,7 +32,7 @@ const PremiumQualityProxies = () => {
       <div className="flex relative">
         <Image
           quality={100}
-          src={GlobeImage}
+          src={theme === "dark" ? DarkGlobeImage : GlobeImage}
           alt="globe"
           className="mb-80 lg:mb-0 ml-10 sm:ml-20 md:ml-36 lg:ml-20"
         />

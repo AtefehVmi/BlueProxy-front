@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import MaskImage from "public/the-best-mask.svg";
 import ShieldIcon from "public/icons/shield-icon.svg";
@@ -6,14 +8,18 @@ import DataScrapingIcon from "public/icons/data-scrape.svg";
 import SettingIcon from "public/icons/setting-icon.svg";
 import FeaturesCard from "./FeaturesCard";
 import TextureImage from "public/features-texture.png";
+import { useTheme } from "next-themes";
+import DarkTextureImage from "public/dark-features-texture.png";
 
 const Features = () => {
+  const { theme } = useTheme();
+
   return (
     <div className="px-3 lg:px-0">
       <div className="relative max-w-1512 mx-auto">
         <Image
           alt=""
-          src={TextureImage}
+          src={theme === "dark" ? DarkTextureImage : TextureImage}
           quality={100}
           className="absolute -z-10 -top-28 left-24"
         />

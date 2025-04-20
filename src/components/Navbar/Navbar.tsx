@@ -12,16 +12,23 @@ import { useScreenContext } from "@/contexts/ScreenContext";
 import { useState } from "react";
 import HamburgerMenu from "./HamburgerMenu";
 import ThemeToggle from "../ThemeToggle";
+import { useTheme } from "next-themes";
+import DarkLogo from "public/logo-dark.svg";
 
 const Navbar = ({ className }: { className?: string }) => {
   const { isDesktopScreen } = useScreenContext();
   const [openMenu, setOpenMenu] = useState(false);
+  const { theme } = useTheme();
 
   return isDesktopScreen ? (
     <header className={cn("z-40 m-auto w-full", className)}>
       <div className="mx-auto max-w-1310 flex items-center justify-between">
         <Link href={""}>
-          <Image src={LogoIcon} alt="logo" />
+          <Image
+            src={theme === "dark" ? DarkLogo : LogoIcon}
+            alt="logo"
+            quality={100}
+          />
         </Link>
 
         <nav>

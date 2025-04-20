@@ -50,7 +50,7 @@ export default function Home() {
       <div className="py-24"></div>
       <Locations />
       <div className="py-12"></div>
-      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200"></div>
       <DashboardSignIn />
     </div>
   );

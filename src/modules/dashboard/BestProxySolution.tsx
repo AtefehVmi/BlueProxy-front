@@ -1,8 +1,12 @@
+"use client";
+
 import TextSm from "@/components/Typography/TextSm";
 import TextXs from "@/components/Typography/TextXs";
 import Image from "next/image";
 import Divider from "public/divider.png";
+import DarkDivider from "public/divider-dark.png";
 import React from "react";
+import { useTheme } from "next-themes";
 
 const solutions = [
   {
@@ -20,6 +24,8 @@ const solutions = [
 ];
 
 const BestProxySolution = () => {
+  const { theme } = useTheme();
+
   return (
     <div className="max-w-1512 mx-auto">
       <div className="max-w-[1044px] xl:ml-24 text-center lg:text-left">
@@ -45,7 +51,7 @@ const BestProxySolution = () => {
               </div>
               {index < 2 && (
                 <Image
-                  src={Divider}
+                  src={theme === "dark" ? DarkDivider : Divider}
                   alt="divider"
                   className="w-[1.81px] h-auto"
                 />

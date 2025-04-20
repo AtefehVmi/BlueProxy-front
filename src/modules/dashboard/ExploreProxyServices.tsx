@@ -6,8 +6,10 @@ import Image from "next/image";
 import ProxyImage1 from "public/explore-proxies.png";
 import ProxyImage2 from "public/explore-proxies-green.png";
 import ProxyImage3 from "public/explore-proxies-red.png";
+import ProxyDarkImage from "public/services-dark.png";
 import { useState } from "react";
 import cn from "@/utils/cn";
+import { useTheme } from "next-themes";
 
 const tabs = [
   {
@@ -36,6 +38,8 @@ const tabs = [
 
 const ExploreProxyServices = () => {
   const [activeTab, setActiveTab] = useState(tabs[0]);
+  const { theme } = useTheme();
+
   return (
     <div
       className={cn("p-5 lg:p-20 dark:bg-dark-200", activeTab.containerColor)}
@@ -60,7 +64,12 @@ const ExploreProxyServices = () => {
         />
       </div>
       <div className="flex items-center justify-center mt-5 px-3 md:px-0">
-        <Image alt="" src={activeTab.image} quality={100} priority />
+        <Image
+          alt=""
+          src={theme === "dark" ? ProxyDarkImage : activeTab.image}
+          quality={100}
+          priority
+        />
       </div>
     </div>
   );

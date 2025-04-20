@@ -44,6 +44,7 @@ export default {
         dark: {
           200: "#1F1F1F",
           300: "#2B2B2B",
+          400: "#373737",
           DEFAULT: "#0B0B0B",
         },
         border: {
@@ -52,6 +53,7 @@ export default {
           "dark-400": "#313131",
           "dark-500": "#2A2A2A",
           "dark-600": "#2D2D2D",
+          "dark-700": "#606060",
         },
         primary: {
           dark: "#1290FF",

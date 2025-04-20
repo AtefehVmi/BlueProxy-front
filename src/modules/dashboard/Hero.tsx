@@ -1,17 +1,24 @@
+"use client";
+
 import Button from "@/components/Button";
 import TextXs from "@/components/Typography/TextXs";
 import GoogleIcon from "public/icons/google-icon.svg";
 import DashboardImage from "public/dashboard.png";
 import Image from "next/image";
 import TextureImage from "public/hero-texture.png";
+import DarkTextureImage from "public/her-texture-dark.png";
+import DashboardDarkImage from "public/hero-dark.png";
 import cn from "@/utils/cn";
 import Link from "next/link";
+import { useTheme } from "next-themes";
 
 const Hero = () => {
+  const { theme } = useTheme();
+
   return (
     <div className="relative max-w-1512 mx-auto">
       <Image
-        src={TextureImage}
+        src={theme === "dark" ? DarkTextureImage : TextureImage}
         alt=""
         className="absolute z-0 top-8"
         quality={100}
@@ -46,12 +53,12 @@ const Hero = () => {
         </div>
         <div className="z-10 lg:-mr-56">
           <Image
-            src={DashboardImage}
+            src={theme === "dark" ? DashboardDarkImage : DashboardImage}
             quality={100}
             priority
             width={1020}
             height={900}
-            className="border p-3 rounded-lg border-border-grey-4 bg-grey5/70"
+            className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
             alt="dashboard image"
           />
         </div>

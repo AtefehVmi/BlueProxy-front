@@ -1,3 +1,5 @@
+"use client";
+
 import cn from "@/utils/cn";
 import Image from "next/image";
 import Logo from "public/logo.svg";
@@ -5,6 +7,8 @@ import TextSm from "./Typography/TextSm";
 import TextXs from "./Typography/TextXs";
 import Button from "./Button";
 import Link from "next/link";
+import DarkLogo from "public/logo-dark.svg";
+import { useTheme } from "next-themes";
 
 const navigation = [
   { name: "Login", href: "" },
@@ -19,11 +23,21 @@ const services = [
 ];
 
 const Footer = () => {
+  const { theme } = useTheme();
+
   return (
-    <div className={cn("border-t rounded border-border-gray-3 px-3 lg:px-0")}>
+    <div
+      className={cn(
+        "border-t rounded border-border-gray-3 dark:border-dark-200 px-3 lg:px-0"
+      )}
+    >
       <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex flex-col md:flex-row justify-between items-start">
         <div>
-          <Image src={Logo} alt="" />
+          <Image
+            src={theme === "dark" ? DarkLogo : Logo}
+            alt=""
+            quality={100}
+          />
           <TextSm className="mt-3 text-black/70 dark:text-white/70">
             Gain a competitive edge with our high-performing residential
             proxies.

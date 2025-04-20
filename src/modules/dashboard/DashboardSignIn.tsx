@@ -1,14 +1,25 @@
+"use client";
+
 import Button from "@/components/Button";
 import TextSm from "@/components/Typography/TextSm";
 import Image from "next/image";
 import Link from "next/link";
 import DashboardImage from "public/bottom-dashboard.png";
 import ChevronIcon from "public/icons/chevron-right.svg";
+import DarkDashImage from "public/dashboard-dark.png";
+import { useTheme } from "next-themes";
 
 const DashboardSignIn = () => {
+  const { theme } = useTheme();
+
   return (
     <div className="max-w-1512 mx-auto relative mb-60 lg:mb-0">
-      <Image src={DashboardImage} alt="" priority quality={100} />
+      <Image
+        src={theme === "dark" ? DarkDashImage : DashboardImage}
+        alt=""
+        priority
+        quality={100}
+      />
       <div
         id="contactus"
         className="absolute z-40 top-3/4 left-0 md:left-[10%] lg:left-[29%]"
