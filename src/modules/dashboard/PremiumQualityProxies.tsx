@@ -8,6 +8,7 @@ import ArrowDown from "public/arrow-down.png";
 import GlobeImage from "public/globe.png";
 import DarkGlobeImage from "public/globe-dark.png";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 const features = [
   "90M+ Residential IPs",
@@ -16,7 +17,14 @@ const features = [
 ];
 
 const PremiumQualityProxies = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="max-w-1404 mx-auto mb-40 md:mb-0">
@@ -30,12 +38,25 @@ const PremiumQualityProxies = () => {
       <div className="py-5"></div>
 
       <div className="flex relative">
-        <Image
-          quality={100}
-          src={theme === "dark" ? DarkGlobeImage : GlobeImage}
-          alt="globe"
-          className="mb-80 lg:mb-0 ml-10 sm:ml-20 md:ml-36 lg:ml-20"
-        />
+        {mounted ? (
+          currentTheme === "dark" ? (
+            <Image
+              quality={100}
+              src={DarkGlobeImage}
+              alt="globe"
+              unoptimized
+              className="mb-80 lg:mb-0 ml-10 sm:ml-20 md:ml-36 lg:ml-20"
+            />
+          ) : (
+            <Image
+              unoptimized
+              quality={100}
+              src={GlobeImage}
+              alt="globe"
+              className="mb-80 lg:mb-0 ml-10 sm:ml-20 md:ml-36 lg:ml-20"
+            />
+          )
+        ) : null}
         <div
           className={cn(
             "max-w-[402px] absolute left-0 sm:left-1/4 lg:left-[57%] top-[40%] lg:top-[18%]",

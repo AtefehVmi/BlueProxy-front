@@ -8,18 +8,39 @@ import DashboardImage from "public/bottom-dashboard.png";
 import ChevronIcon from "public/icons/chevron-right.svg";
 import DarkDashImage from "public/dashboard-dark.png";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 const DashboardSignIn = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="max-w-1512 mx-auto relative mb-60 lg:mb-0">
-      <Image
-        src={theme === "dark" ? DarkDashImage : DashboardImage}
-        alt=""
-        priority
-        quality={100}
-      />
+      {mounted ? (
+        currentTheme === "dark" ? (
+          <Image
+            unoptimized
+            src={DarkDashImage}
+            alt=""
+            priority
+            quality={100}
+          />
+        ) : (
+          <Image
+            unoptimized
+            src={DashboardImage}
+            alt=""
+            priority
+            quality={100}
+          />
+        )
+      ) : null}
       <div
         id="contactus"
         className="absolute z-40 top-3/4 left-0 md:left-[10%] lg:left-[29%]"

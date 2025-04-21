@@ -16,6 +16,7 @@ import Image from "next/image";
 import Ellipse from "public/ellipse.png";
 import DarkEllipse from "public/ellipse-dark.png";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 const businessUsages = [
   { title: "Travel Aggregation", icon: TravelIcon },
@@ -33,15 +34,32 @@ const BusinessProxyUsage = () => {
   const firstRow = businessUsages.slice(0, 5);
   const secondRow = businessUsages.slice(5, 9);
 
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="relative max-w-1512 mx-auto">
-      <Image
-        src={theme === "dark" ? DarkEllipse : Ellipse}
-        className="absolute -z-10 -top-40 left-0"
-        alt=""
-      />
+      {mounted ? (
+        currentTheme === "dark" ? (
+          <Image
+            src={DarkEllipse}
+            className="absolute -z-10 -top-40 left-0"
+            alt=""
+          />
+        ) : (
+          <Image
+            src={Ellipse}
+            className="absolute -z-10 -top-40 left-0"
+            alt=""
+          />
+        )
+      ) : null}
       <div className="max-w-[820px] mx-auto">
         <h2 className="text-3xl font-medium text-center">
           How Businesses Leverage Our Proxies

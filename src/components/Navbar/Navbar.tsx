@@ -6,10 +6,11 @@ import Link from "next/link";
 import LogoIcon from "public/logo.svg";
 import ChevronIcon from "public/icons/chevron-down.svg";
 import MenuIcon from "public/icons/menu-icon.svg";
+import DarkMenuIcon from "public/icons/menu-dark.svg";
 import style from "./Navbar.module.css";
 import Button from "../Button";
 import { useScreenContext } from "@/contexts/ScreenContext";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import HamburgerMenu from "./HamburgerMenu";
 import ThemeToggle from "../ThemeToggle";
 import { useTheme } from "next-themes";
@@ -18,17 +19,26 @@ import DarkLogo from "public/logo-dark.svg";
 const Navbar = ({ className }: { className?: string }) => {
   const { isDesktopScreen } = useScreenContext();
   const [openMenu, setOpenMenu] = useState(false);
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return isDesktopScreen ? (
     <header className={cn("z-40 m-auto w-full", className)}>
       <div className="mx-auto max-w-1310 flex items-center justify-between">
         <Link href={""}>
-          <Image
-            src={theme === "dark" ? DarkLogo : LogoIcon}
-            alt="logo"
-            quality={100}
-          />
+          {mounted ? (
+            currentTheme === "dark" ? (
+              <Image src={DarkLogo} alt="logo" quality={100} />
+            ) : (
+              <Image src={LogoIcon} alt="logo" quality={100} />
+            )
+          ) : null}
         </Link>
 
         <nav>
@@ -84,10 +94,22 @@ const Navbar = ({ className }: { className?: string }) => {
       )}
     >
       <Link href={""}>
-        <Image src={LogoIcon} alt="logo" />
+        {mounted ? (
+          currentTheme === "dark" ? (
+            <Image src={DarkLogo} alt="logo" />
+          ) : (
+            <Image src={LogoIcon} alt="logo" />
+          )
+        ) : null}
       </Link>
       <button onClick={() => setOpenMenu(!openMenu)}>
-        <Image className="cursor-pointer" src={MenuIcon} alt="menu" />
+        {mounted ? (
+          currentTheme === "dark" ? (
+            <Image className="cursor-pointer" src={DarkMenuIcon} alt="menu" />
+          ) : (
+            <Image className="cursor-pointer" src={MenuIcon} alt="menu" />
+          )
+        ) : null}
       </button>
       {openMenu && <HamburgerMenu setCloseMenu={() => setOpenMenu(false)} />}
     </header>

@@ -10,19 +10,38 @@ import FeaturesCard from "./FeaturesCard";
 import TextureImage from "public/features-texture.png";
 import { useTheme } from "next-themes";
 import DarkTextureImage from "public/dark-features-texture.png";
+import { useEffect, useState } from "react";
 
 const Features = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="px-3 lg:px-0">
       <div className="relative max-w-1512 mx-auto">
-        <Image
-          alt=""
-          src={theme === "dark" ? DarkTextureImage : TextureImage}
-          quality={100}
-          className="absolute -z-10 -top-28 left-24"
-        />
+        {mounted ? (
+          currentTheme === "dark" ? (
+            <Image
+              alt=""
+              src={DarkTextureImage}
+              quality={100}
+              className="absolute -z-10 -top-28 left-24"
+            />
+          ) : (
+            <Image
+              alt=""
+              src={TextureImage}
+              quality={100}
+              className="absolute -z-10 -top-28 left-24"
+            />
+          )
+        ) : null}
         <div className="relative z-50 max-w-[309px] mx-auto flex items-center justify-center">
           <Image
             src={MaskImage}

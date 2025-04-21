@@ -11,18 +11,37 @@ import DashboardDarkImage from "public/hero-dark.png";
 import cn from "@/utils/cn";
 import Link from "next/link";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 const Hero = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="relative max-w-1512 mx-auto">
-      <Image
-        src={theme === "dark" ? DarkTextureImage : TextureImage}
-        alt=""
-        className="absolute z-0 top-8"
-        quality={100}
-      />
+      {mounted ? (
+        currentTheme === "dark" ? (
+          <Image
+            src={DarkTextureImage}
+            alt=""
+            className="absolute z-0 top-8"
+            quality={100}
+          />
+        ) : (
+          <Image
+            src={TextureImage}
+            alt=""
+            className="absolute z-0 top-8"
+            quality={100}
+          />
+        )
+      ) : null}
       <div
         className={cn(
           "max-w-1404 ml-auto",
@@ -52,15 +71,31 @@ const Hero = () => {
           </div>
         </div>
         <div className="z-10 lg:-mr-56">
-          <Image
-            src={theme === "dark" ? DashboardDarkImage : DashboardImage}
-            quality={100}
-            priority
-            width={1020}
-            height={900}
-            className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
-            alt="dashboard image"
-          />
+          {mounted ? (
+            currentTheme === "dark" ? (
+              <Image
+                src={DashboardDarkImage}
+                quality={100}
+                priority
+                width={1020}
+                height={900}
+                unoptimized
+                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
+                alt="dashboard image"
+              />
+            ) : (
+              <Image
+                src={DashboardImage}
+                quality={100}
+                priority
+                width={1020}
+                height={900}
+                unoptimized
+                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
+                alt="dashboard image"
+              />
+            )
+          ) : null}
         </div>
       </div>
     </div>

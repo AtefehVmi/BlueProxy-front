@@ -5,7 +5,7 @@ import TextXs from "@/components/Typography/TextXs";
 import Image from "next/image";
 import Divider from "public/divider.png";
 import DarkDivider from "public/divider-dark.png";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
 
 const solutions = [
@@ -24,7 +24,14 @@ const solutions = [
 ];
 
 const BestProxySolution = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div className="max-w-1512 mx-auto">
@@ -49,13 +56,22 @@ const BestProxySolution = () => {
                   {item.desc}
                 </TextXs>
               </div>
-              {index < 2 && (
-                <Image
-                  src={theme === "dark" ? DarkDivider : Divider}
-                  alt="divider"
-                  className="w-[1.81px] h-auto"
-                />
-              )}
+              {index < 2 &&
+                (mounted ? (
+                  currentTheme === "dark" ? (
+                    <Image
+                      src={DarkDivider}
+                      alt="divider"
+                      className="w-[1.81px] h-auto"
+                    />
+                  ) : (
+                    <Image
+                      src={Divider}
+                      alt="divider"
+                      className="w-[1.81px] h-auto"
+                    />
+                  )
+                ) : null)}
             </React.Fragment>
           ))}
         </div>

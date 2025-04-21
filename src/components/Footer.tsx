@@ -9,6 +9,7 @@ import Button from "./Button";
 import Link from "next/link";
 import DarkLogo from "public/logo-dark.svg";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 const navigation = [
   { name: "Login", href: "" },
@@ -23,7 +24,14 @@ const services = [
 ];
 
 const Footer = () => {
-  const { theme } = useTheme();
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
 
   return (
     <div
@@ -33,11 +41,13 @@ const Footer = () => {
     >
       <div className="max-w-[1312px] mx-auto mt-10 mb-6 flex flex-col md:flex-row justify-between items-start">
         <div>
-          <Image
-            src={theme === "dark" ? DarkLogo : Logo}
-            alt=""
-            quality={100}
-          />
+          {mounted ? (
+            currentTheme === "dark" ? (
+              <Image src={DarkLogo} alt="" quality={100} />
+            ) : (
+              <Image src={Logo} alt="" quality={100} />
+            )
+          ) : null}
           <TextSm className="mt-3 text-black/70 dark:text-white/70">
             Gain a competitive edge with our high-performing residential
             proxies.
