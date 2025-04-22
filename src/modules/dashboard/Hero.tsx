@@ -53,7 +53,7 @@ const Hero = () => {
             Your key to unrestricted
             <br /> internet access
           </h1>
-          <TextXs className="mt-4 text-black/70">
+          <TextXs className="mt-4 text-black/70 dark:text-white/70">
             Unlock Unmatched Speed and Reliability with Our Advanced Ethical
             Proxy Network – Over 45M+ Proxies and 99.9% Guaranteed Uptime to
             Power Your Success!
