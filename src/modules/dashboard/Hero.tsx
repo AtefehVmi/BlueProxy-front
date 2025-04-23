@@ -77,8 +77,8 @@ const Hero = () => {
                 src={DashboardDarkImage}
                 quality={100}
                 priority
-                width={1020}
-                height={900}
+                width={996}
+                height={560}
                 unoptimized
                 className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
                 alt="dashboard image"
@@ -89,7 +89,7 @@ const Hero = () => {
                 quality={100}
                 priority
                 width={1020}
-                height={900}
+                height={558}
                 unoptimized
                 className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
                 alt="dashboard image"

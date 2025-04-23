@@ -58,7 +58,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
           <span className="text-base leading-5 font-medium text-lightBlue">
             $
           </span>
-          <p className="text-22 leading-7 font-medium">{price}</p>
+          <p className="text-22 leading-7 font-medium">{price.toFixed(2)}</p>
           <span className="font-medium text-13 text-grey3">/month</span>
         </div>
 

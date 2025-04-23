@@ -72,7 +72,7 @@ const PremiumQualityProxies = () => {
               <span className="text-lightBlue">.</span>
             </p>
             <TextSm className="mt-5 text-black/70 dark:text-white/70">
-              Our residential proxy network offers over 15M IPs with an average
+              Our residential proxy network offers over 90M+ IPs with an average
               ping under 15ms, making it one of the fastest and most versatile
               solutions. Explore the many use cases we support below.
             </TextSm>

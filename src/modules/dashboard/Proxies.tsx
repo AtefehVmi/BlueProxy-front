@@ -30,24 +30,24 @@ const Proxies = () => {
           proxyName="Rotating Residential Proxies"
           price={2.5}
           startAt=""
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          useCases={["Dedicated Private Pool", "API for Stats"]}
+          desc="Rotate through pools of real-home IPs to stay undetected and avoid blocks."
+          useCases={["Rotating Residential", "Data Scraping"]}
         />
         <ProxyCard
           icon={IspIcon}
           proxyName="ISP Proxies"
           price={4}
           startAt=""
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          useCases={["Brand Protection", "SERP Scraping"]}
+          desc="Assign static, ISP-backed IP addresses for stable, long-term connections."
+          useCases={["Account Management", "Brand Protection"]}
         />
         <ProxyCard
           icon={DatacenterIcon}
           proxyName="Datacenter Proxies"
           price={3.6}
           startAt=""
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          useCases={["99.9%  uptime", "High capability proxies"]}
+          desc="Leverage high-speed, low-latency IPs hosted in Tier-1 datacenters."
+          useCases={["High Volume Scraping", "Latency Bots"]}
         />
       </div>
     </div>

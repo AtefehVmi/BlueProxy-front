@@ -12,9 +12,8 @@ import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
 const navigation = [
-  { name: "Login", href: "" },
-  { name: "Register", href: "" },
-  { name: "Buy Proxy", href: "" },
+  { name: "Login", href: "https://dashboard.beyondproxy.io/sign-in" },
+  { name: "Register", href: "https://dashboard.beyondproxy.io/sign-up" },
 ];
 
 const services = [

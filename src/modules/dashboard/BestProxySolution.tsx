@@ -77,9 +77,9 @@ const BestProxySolution = () => {
         </div>
 
         <p className="text-10 text-black/50 dark:text-white/50 mt-7">
-          Experience the best of both worlds with our ISP proxies. Combining the
-          speed of datacenter proxies and the reliability of residential
-          proxies, they are perfect for versatile use cases.
+          From genuine home IPs to carrier-backed static connections and
+          ultra-fast datacenter nodes—pick the right blend of speed, stability,
+          and authenticity for every mission.
         </p>
       </div>
     </div>
