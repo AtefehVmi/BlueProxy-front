@@ -1,3 +1,4 @@
+import ServiceSection from "@/components/ServiceSection";
 import BestProxySolution from "@/modules/dashboard/BestProxySolution";
 import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
 import DashboardSignIn from "@/modules/dashboard/DashboardSignIn";
@@ -43,6 +44,7 @@ export default function Home() {
       <Proxies />
       <div className="py-24"></div>
       <ExploreProxyServices />
+      <ServiceSection />
       <div className="py-20"></div>
       <BestProxySolution />
       <div className="py-40"></div>

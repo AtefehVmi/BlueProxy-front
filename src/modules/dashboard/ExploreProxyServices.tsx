@@ -2,14 +2,12 @@
 
 import TextSm from "@/components/Typography/TextSm";
 import TabGroup from "./TabGroup";
-import Image from "next/image";
 import ProxyImage1 from "public/explore-proxies.png";
 import ProxyImage2 from "public/explore-proxies-green.png";
 import ProxyImage3 from "public/explore-proxies-red.png";
-import ProxyDarkImage from "public/services-dark.png";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import cn from "@/utils/cn";
-import { useTheme } from "next-themes";
+import ServiceSection from "@/components/ServiceSection";
 
 const tabs = [
   {
@@ -18,6 +16,13 @@ const tabs = [
     header: "Residential Proxies",
     colors: "bg-lightBlue2 dark:bg-dark-200 border-borderBlue text-lightBlue3",
     containerColor: "bg-lightBlue4",
+    cards: (
+      <ServiceSection
+        className="bg-lightBlue"
+        containerClass="bg-lightBlue2 dark:bg-dark"
+        gradient="bg-blue-linear"
+      />
+    ),
   },
   {
     id: 1,
@@ -26,6 +31,13 @@ const tabs = [
     colors:
       "bg-lightGreen3 dark:bg-dark-200 border-borderGreen text-lightGreen1",
     containerColor: "bg-lightGreen2",
+    cards: (
+      <ServiceSection
+        gradient="bg-green-linear"
+        className="bg-lightGreen"
+        containerClass="bg-lightGreen3 dark:bg-dark"
+      />
+    ),
   },
   {
     id: 2,
@@ -33,19 +45,18 @@ const tabs = [
     header: "Datacenter Proxies",
     colors: "bg-lightRed3 dark:bg-dark-200 border-borderRed text-lightRed1",
     containerColor: "bg-lightRed2",
+    cards: (
+      <ServiceSection
+        gradient="bg-pink-linear"
+        className="bg-lightRed"
+        containerClass="bg-lightRed3 dark:bg-dark"
+      />
+    ),
   },
 ];
 
 const ExploreProxyServices = () => {
   const [activeTab, setActiveTab] = useState(tabs[0]);
-  const { theme, resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  const currentTheme = resolvedTheme || theme;
 
   return (
     <div
@@ -69,27 +80,6 @@ const ExploreProxyServices = () => {
           activeTab={activeTab}
           onTabChange={setActiveTab}
         />
-      </div>
-      <div className="flex items-center justify-center mt-5 px-3 md:px-0">
-        {mounted ? (
-          currentTheme === "dark" ? (
-            <Image
-              unoptimized
-              alt=""
-              src={ProxyDarkImage}
-              quality={100}
-              priority
-            />
-          ) : (
-            <Image
-              unoptimized
-              alt=""
-              src={activeTab.image}
-              quality={100}
-              priority
-            />
-          )
-        ) : null}
       </div>
     </div>
   );

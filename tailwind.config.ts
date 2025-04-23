@@ -18,6 +18,8 @@ export default {
         foreground: "var(--foreground)",
         deepBlue: "#10141E",
         lightBlue: "#1290FF",
+        lightGreen: "#12FF89",
+        lightRed: "#F94C86",
         grey: "#F5F5F5",
         grey2: "#F7F7F8",
         grey3: "#B1B1B1",
@@ -60,7 +62,12 @@ export default {
         },
         button: { "dark-1": "#111621", "dark-2": "#EDEDED" },
       },
-      maxWidth: { 1310: "1310px", 1404: "1404px", 1512: "1512px" },
+      maxWidth: {
+        1310: "1310px",
+        1404: "1404px",
+        1512: "1512px",
+        1040: "1040px",
+      },
       boxShadow: {
         button:
           "0px 4px 4.4px 0px #191F2F inset, 0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #05070A",
@@ -75,7 +82,15 @@ export default {
           "0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #FFFFFF, 0px 4px 4.4px 0px #242424",
       },
       backgroundImage: {
+        "services-dark":
+          "linear-gradient(270deg, rgba(11, 11, 11, 0) 0%, #0B0B0B 100%)",
         "button-gradient": "linear-gradient(180deg, #EDEDED 0%, #EBEBEB 100%)",
+        "blue-linear":
+          "linear-gradient(270deg, rgba(236, 247, 252, 0) 0%, #ECF7FC 100%)",
+        "pink-linear":
+          "linear-gradient(270deg, rgba(252, 236, 243, 0) 0%, #FCECF3 100%)",
+        "green-linear":
+          "linear-gradient(270deg, rgba(236, 252, 240, 0) 0%, #ECFCF0 100%)",
       },
       fontSize: {
         45: ["45px", "59px"],
@@ -84,6 +99,7 @@ export default {
         13: ["13px", "16px"],
       },
       gap: { 23: "23px" },
+      margin: { 89: "89px" },
     },
   },
   plugins: [],
