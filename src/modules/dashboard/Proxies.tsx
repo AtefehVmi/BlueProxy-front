@@ -28,10 +28,10 @@ const Proxies = () => {
           bookmark
           icon={RotatingIcon}
           proxyName="Rotating Residential Proxies"
-          price={2.5}
+          price={2.0}
           startAt=""
           desc="Rotate through pools of real-home IPs to stay undetected and avoid blocks."
-          useCases={["Rotating Residential", "Data Scraping"]}
+          useCases={["Live Monitoring", "Data Scraping"]}
         />
         <ProxyCard
           icon={IspIcon}
@@ -47,7 +47,7 @@ const Proxies = () => {
           price={3.6}
           startAt=""
           desc="Leverage high-speed, low-latency IPs hosted in Tier-1 datacenters."
-          useCases={["High Volume Scraping", "Latency Bots"]}
+          useCases={["High Volume Scraping", "Low-Latency Bots"]}
         />
       </div>
     </div>

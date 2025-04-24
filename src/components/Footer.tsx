@@ -18,8 +18,8 @@ const navigation = [
 
 const services = [
   { name: "Residential Proxies", href: "" },
-  { name: "Datacenter Proxies", href: "" },
   { name: "ISP Proxies", href: "" },
+  { name: "Datacenter Proxies", href: "" },
 ];
 
 const Footer = () => {
