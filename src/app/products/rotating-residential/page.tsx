@@ -1,3 +1,4 @@
+import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
 import ResidentialImage from "public/products/proxy-dashboard.png";
 
@@ -10,6 +11,15 @@ const RotatingResiPage = () => {
         image={ResidentialImage}
       />
       <div className="py-9"></div>
+      <ProductDesc
+        title="What is Residential Proxy?"
+        desc="Our residential proxy network offers over 15M IPs with an average ping under 15ms, making it one of the fastest and most versatile solutions. Explore the many use cases we support below."
+        texts={[
+          "It uses IP addresses assigned to actual homeowners.",
+          "These IPs are tied to a physical location (like someone's home).",
+          "They appear legitimate to websites, since they look like regular users browsing the web.",
+        ]}
+      />
     </div>
   );
 };
