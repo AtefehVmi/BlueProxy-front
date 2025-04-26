@@ -1,3 +1,4 @@
+import Locations from "@/modules/dashboard/Locations";
 import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
 import ResidentialImage from "public/products/proxy-dashboard.png";
@@ -20,6 +21,12 @@ const RotatingResiPage = () => {
           "They appear legitimate to websites, since they look like regular users browsing the web.",
         ]}
       />
+      <Locations
+        bgTexture={true}
+        title="Residential Proxy Locations"
+        btnText="All Available Location"
+      />
+      <div className="py-52"></div>
     </div>
   );
 };
