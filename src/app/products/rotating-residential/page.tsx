@@ -2,6 +2,7 @@ import Locations from "@/modules/dashboard/Locations";
 import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
+import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import ResidentialImage from "public/products/proxy-dashboard.png";
 
 const RotatingResiPage = () => {
@@ -29,6 +30,8 @@ const RotatingResiPage = () => {
       />
       <div className="py-52"></div>
       <ProxyPlans title="Buy Residential Proxy Bandwidth" />
+      <div className="py-28"></div>
+      <WhyThisProxy />
       <div className="py-28"></div>
     </div>
   );

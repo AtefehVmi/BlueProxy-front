@@ -17,3 +17,15 @@ body {
   background: var(--background);
   font-family: var(--font-instrumentsans), sans-serif;
 }
+
+@keyframes progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+.animate-progress {
+  animation: progress 10s linear forwards;
+}

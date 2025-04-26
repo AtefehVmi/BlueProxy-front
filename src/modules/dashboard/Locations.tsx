@@ -25,13 +25,13 @@ type Props = { title?: string; btnText?: string; bgTexture?: boolean };
 
 const Locations: React.FC<Props> = ({ title, btnText, bgTexture = false }) => {
   return (
-    <div id="locations" className="max-w-[1920px] mx-auto relative z-0">
+    <div id="locations" className="max-w-1512 mx-auto relative z-0">
       {bgTexture && (
         <Image
           src={TextureImage}
           alt=""
           width={1569}
-          className="absolute -top-56 left-24 1800:left-52 -z-10"
+          className="absolute -top-56 left-24 -z-10"
           quality={100}
         />
       )}
