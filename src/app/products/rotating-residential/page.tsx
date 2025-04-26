@@ -4,6 +4,7 @@ import ContactUs from "@/modules/Products/ContactUs";
 import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
+import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import ResidentialImage from "public/products/proxy-dashboard.png";
 
@@ -36,8 +37,11 @@ const RotatingResiPage = () => {
       <WhyThisProxy />
       <div className="py-28"></div>
       <BusinessProxyUsage bgTexture={false} />
-      <div className="pt-20"></div>
+      <div className="py-20"></div>
       <ContactUs />
+      <div className="py-20"></div>
+      <Trust title="ThrustWorthy Residential Proxy" />
+      <div className="py-20"></div>
     </div>
   );
 };

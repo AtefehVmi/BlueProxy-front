@@ -54,9 +54,6 @@ const Plan: React.FC<PlanProps> = ({
 
       <div className="mt-4">
         <div className="flex items-baseline">
-          <span className="text-base leading-5 font-medium text-lightBlue">
-            $
-          </span>
           <p className="text-22 leading-7 font-medium">{perPlan}</p>
           <span className="font-medium text-13 text-grey3">{tag}</span>
         </div>
