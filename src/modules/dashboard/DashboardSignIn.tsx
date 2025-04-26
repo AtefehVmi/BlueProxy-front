@@ -2,15 +2,28 @@
 
 import Button from "@/components/Button";
 import TextSm from "@/components/Typography/TextSm";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
-import DashboardImage from "public/bottom-dashboard.png";
 import ChevronIcon from "public/icons/chevron-right.svg";
 import DarkDashImage from "public/dashboard-dark.png";
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 
-const DashboardSignIn = () => {
+type Props = {
+  title: string;
+  btnText: string;
+  btnLink: string;
+  image: StaticImageData;
+  chevron?: boolean;
+};
+
+const DashboardSignIn: React.FC<Props> = ({
+  title,
+  btnLink,
+  btnText,
+  image,
+  chevron = true,
+}) => {
   const { theme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
@@ -32,13 +45,7 @@ const DashboardSignIn = () => {
             quality={100}
           />
         ) : (
-          <Image
-            unoptimized
-            src={DashboardImage}
-            alt=""
-            priority
-            quality={100}
-          />
+          <Image unoptimized src={image} alt="" priority quality={100} />
         )
       ) : null}
       <div
@@ -48,16 +55,14 @@ const DashboardSignIn = () => {
         <p className="text-10 font-medium text-center text-lightBlue">
           STREAMLINE YOUR PROXY MANAGEMENT
         </p>
-        <h2 className="text-3xl text-center font-medium mt-4">
-          A Refreshed, Easy-to-Use Dashboard
-        </h2>
+        <h2 className="text-3xl text-center font-medium mt-4">{title}</h2>
         <TextSm className="text-black/70 dark:text-white/70 text-center mt-3">
           Experience a fresh, modern interface designed to simplify
           configuration, tracking, and automation.
         </TextSm>
         <div className="flex justify-center items-center mt-8">
-          <Link href={"https://dashboard.beyondproxy.io"}>
-            <Button RightIcon={ChevronIcon}>Sign in Now</Button>
+          <Link href={btnLink}>
+            <Button RightIcon={chevron && ChevronIcon}>{btnText}</Button>
           </Link>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
+import DashboardSignIn from "@/modules/dashboard/DashboardSignIn";
 import Locations from "@/modules/dashboard/Locations";
 import ContactUs from "@/modules/Products/ContactUs";
 import ProductDesc from "@/modules/Products/ProductDesc";
@@ -7,6 +8,7 @@ import ProxyPlans from "@/modules/Products/ProxyPlans";
 import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import ResidentialImage from "public/products/proxy-dashboard.png";
+import RotatingImage from "public/products/rotating.jpg";
 
 const RotatingResiPage = () => {
   return (
@@ -42,6 +44,14 @@ const RotatingResiPage = () => {
       <div className="py-20"></div>
       <Trust title="ThrustWorthy Residential Proxy" />
       <div className="py-20"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 mb-14"></div>
+      <DashboardSignIn
+        chevron={false}
+        image={RotatingImage}
+        btnLink=""
+        btnText="Buy now"
+        title="A Refreshed, Easy-to-Use Purchase Residential Proxy"
+      />
     </div>
   );
 };

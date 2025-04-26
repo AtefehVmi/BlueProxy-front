@@ -8,6 +8,7 @@ import Locations from "@/modules/dashboard/Locations";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
 import { Metadata } from "next";
+import DashboardImage from "public/bottom-dashboard.png";
 
 export const metadata: Metadata = {
   title: "BeyondProxy",
@@ -51,7 +52,12 @@ export default function Home() {
       <Locations />
       <div className="py-12"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200"></div>
-      <DashboardSignIn />
+      <DashboardSignIn
+        btnLink="https://dashboard.beyondproxy.io"
+        title="A Refreshed, Easy-to-Use Dashboard"
+        btnText="Sign in Now"
+        image={DashboardImage}
+      />
     </div>
   );
 }
