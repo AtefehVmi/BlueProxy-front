@@ -1,0 +1,62 @@
+"use client";
+
+import Button from "@/components/Button";
+import TextXs from "@/components/Typography/TextXs";
+import Image, { StaticImageData } from "next/image";
+import TextureImage from "public/hero-texture.png";
+import cn from "@/utils/cn";
+import Link from "next/link";
+import React from "react";
+
+type Props = { title: string; desc: string; image: StaticImageData };
+
+const ProductHero: React.FC<Props> = ({ title, desc, image }) => {
+  return (
+    <div className="relative max-w-1512 mx-auto">
+      <Image
+        src={TextureImage}
+        alt=""
+        className="absolute z-0 top-8"
+        quality={100}
+      />
+
+      <div
+        className={cn(
+          "max-w-1404 ml-auto",
+          "flex flex-col lg:flex-row gap-6 items-center pt-16 overflow-hidden xl:overflow-visible"
+        )}
+      >
+        <div className="max-w-[36.75rem] z-10 text-center lg:text-left">
+          <h1 className="font-medium text-45">{title}</h1>
+          <TextXs className="mt-4 text-black/70 dark:text-white/70">
+            {desc}
+          </TextXs>
+
+          <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-6 mt-8 whitespace-nowrap">
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button className="px-6 py-3">Buy Now</Button>
+            </Link>
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button variant="secondary" className="px-7 py-3">
+                Pricing
+              </Button>
+            </Link>
+          </div>
+        </div>
+        <div className="z-10 lg:-mr-56">
+          <Image
+            src={image}
+            quality={100}
+            priority
+            width={1020}
+            height={558}
+            unoptimized
+            className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
+            alt="dashboard image"
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+export default ProductHero;
