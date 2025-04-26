@@ -1,52 +1,23 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import TextSm from "@/components/Typography/TextSm";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import TextureImage from "public/features-texture.png";
-import RotatingImage1 from "public/products/rotating-first.png";
-import RotatingImage2 from "public/products/rotating-second.png";
-import RotatingImage3 from "public/products/rotating-third.png";
-import ShieldIcon from "public/icons/shield.svg";
+
 import CheckIcon from "public/icons/blue-tick-icon.svg";
-import BotsIcon from "public/icons/bots.svg";
-import GeoIcon from "public/icons/geo.svg";
 
-const tabs = [
-  {
-    id: 0,
-    image: RotatingImage1,
-    icon: ShieldIcon,
-    title: "Avoid Detection & Bans",
-    features: [
-      "Websites are smart—they can often detect and block data center proxies.",
-      "Residential proxies look like normal user traffic, so you’re way less likely to get blocked.",
-      "Ideal for sensitive tasks like automation, scraping, or managing multiple accounts.",
-    ],
-  },
-  {
-    id: 1,
-    image: RotatingImage2,
-    icon: BotsIcon,
-    title: "Better for Bots & Automation",
-    features: [
-      "If you're using bots (for sneakers, tickets, social media, etc.), residential proxies mimic real user behavior",
-      "This keeps your bots from being flagged, which is crucial for scaling operations safely.",
-    ],
-  },
-  {
-    id: 2,
-    image: RotatingImage3,
-    icon: GeoIcon,
-    title: "Bypass Geo-Restrictions",
-    features: [
-      "Want to access a site or content only available in a certain country? Residential proxies can make it look like you're browsing from anywhere in the world.",
-      "Common use cases: streaming services, price comparisons, ad testing, and more.",
-    ],
-  },
-];
+type Tabs = {
+  id: number;
+  image: StaticImageData;
+  icon: StaticImageData;
+  title: string;
+  features: string[];
+};
 
-const WhyThisProxy = () => {
+type Props = { title: string; desc: string; tabs: Tabs[] };
+
+const WhyThisProxy: React.FC<Props> = ({ title, desc, tabs }) => {
   const [activeIndex, setActiveIndex] = useState<number>(0);
 
   useEffect(() => {
@@ -55,7 +26,7 @@ const WhyThisProxy = () => {
     }, 10000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [tabs.length]);
 
   return (
     <div className="max-w-1512 mx-auto relative">
@@ -67,13 +38,9 @@ const WhyThisProxy = () => {
         quality={100}
       />
 
-      <p className="text-3xl font-medium text-center">
-        why should we use residential proxy?
-      </p>
+      <p className="text-3xl font-medium text-center">{title}</p>
       <TextSm className="text-black/70 text-center max-w-[594px] mx-auto mt-3">
-        Great question! Using a residential proxy gives you a serious edge when
-        it comes to privacy, access, and avoiding detection. Here&apos;s a
-        deeper look at why you’d want to use one:
+        {desc}
       </TextSm>
 
       <div className="mt-20 flex items-center gap-6 justify-center max-w-[1073px] mx-auto">

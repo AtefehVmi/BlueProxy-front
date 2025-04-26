@@ -49,13 +49,13 @@ const Plan: React.FC<PlanProps> = ({
         >
           <Image src={PlanIcon} alt="" className="min-h-fit min-w-fit" />
         </span>
-        <TextSm className="font-medium">{plan} GB</TextSm>
+        <TextSm className="font-medium">{plan}</TextSm>
       </div>
 
       <div className="mt-4">
         <div className="flex items-baseline">
-          <p className="text-22 leading-7 font-medium">{perPlan}</p>
-          <span className="font-medium text-13 text-grey3">{tag}</span>
+          <p className="text-xs leading-7 font-medium">{perPlan}</p>
+          <span className="font-medium text-xs text-grey3">{tag}</span>
         </div>
 
         <p className="text-xs font-medium text-grey3 mt-4">{desc}</p>

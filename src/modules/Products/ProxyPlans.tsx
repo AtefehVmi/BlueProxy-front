@@ -2,9 +2,17 @@ import TextSm from "@/components/Typography/TextSm";
 import React from "react";
 import Plan from "./Plan";
 
-type Props = { title: string };
+type Plans = {
+  plan: string;
+  perPlan: string;
+  desc: string;
+  totalPrice: number;
+  tag: string;
+};
 
-const ProxyPlans: React.FC<Props> = ({ title }) => {
+type Props = { title: string; plans: Plans[] };
+
+const ProxyPlans: React.FC<Props> = ({ title, plans }) => {
   return (
     <div
       id="pricing"
@@ -22,29 +30,16 @@ const ProxyPlans: React.FC<Props> = ({ title }) => {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 lg:mt-0">
-        <Plan
-          plan="1"
-          perPlan="$ 3.50"
-          tag="/Price Per GB"
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          totalPrice={3.5}
-        />
-
-        <Plan
-          plan="5"
-          perPlan="$ 3.50"
-          tag="/Price Per GB"
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          totalPrice={12.5}
-        />
-
-        <Plan
-          plan="10"
-          perPlan="$ 3.50"
-          tag="/Price Per GB"
-          desc="Residential proxies are IP addresses provided by Internet Service Providers to homeowners."
-          totalPrice={20.5}
-        />
+        {plans.map((plan, index) => (
+          <Plan
+            key={index}
+            plan={plan.plan}
+            perPlan={plan.perPlan}
+            tag={plan.tag}
+            desc={plan.desc}
+            totalPrice={plan.totalPrice}
+          />
+        ))}
       </div>
     </div>
   );

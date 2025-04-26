@@ -9,6 +9,12 @@ import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import ResidentialImage from "public/products/proxy-dashboard.png";
 import RotatingImage from "public/products/rotating.jpg";
+import RotatingImage1 from "public/products/rotating-first.png";
+import RotatingImage2 from "public/products/rotating-second.png";
+import RotatingImage3 from "public/products/rotating-third.png";
+import ShieldIcon from "public/icons/shield.svg";
+import BotsIcon from "public/icons/bots.svg";
+import GeoIcon from "public/icons/geo.svg";
 
 const RotatingResiPage = () => {
   return (
@@ -34,9 +40,72 @@ const RotatingResiPage = () => {
         btnText="All Available Location"
       />
       <div className="py-52"></div>
-      <ProxyPlans title="Buy Residential Proxy Bandwidth" />
+      <ProxyPlans
+        plans={[
+          {
+            plan: "1 GB",
+            perPlan: "$3.50",
+            tag: "/Price Per GB",
+            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
+            totalPrice: 3.5,
+          },
+          {
+            plan: "5 GB",
+            perPlan: "$3.50",
+            tag: "/Price Per GB",
+            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
+            totalPrice: 12.5,
+          },
+          {
+            plan: "10 GB",
+            perPlan: "$3.50",
+            tag: "/Price Per GB",
+            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
+            totalPrice: 20.5,
+          },
+        ]}
+        title="Buy Residential Proxy Bandwidth"
+      />
       <div className="py-28"></div>
-      <WhyThisProxy />
+      <WhyThisProxy
+        tabs={[
+          {
+            id: 0,
+            image: RotatingImage1,
+            icon: ShieldIcon,
+            title: "Avoid Detection & Bans",
+            features: [
+              "Websites are smart—they can often detect and block data center proxies.",
+              "Residential proxies look like normal user traffic, so you’re way less likely to get blocked.",
+              "Ideal for sensitive tasks like automation, scraping, or managing multiple accounts.",
+            ],
+          },
+          {
+            id: 1,
+            image: RotatingImage2,
+            icon: BotsIcon,
+            title: "Better for Bots & Automation",
+            features: [
+              "If you're using bots (for sneakers, tickets, social media, etc.), residential proxies mimic real user behavior",
+              "This keeps your bots from being flagged, which is crucial for scaling operations safely.",
+            ],
+          },
+          {
+            id: 2,
+            image: RotatingImage3,
+            icon: GeoIcon,
+            title: "Bypass Geo-Restrictions",
+            features: [
+              "Want to access a site or content only available in a certain country? Residential proxies can make it look like you're browsing from anywhere in the world.",
+              "Common use cases: streaming services, price comparisons, ad testing, and more.",
+            ],
+          },
+        ]}
+        title="why should we use residential proxy?"
+        desc="Great question! Using a residential proxy gives you a serious edge when
+        it comes to privacy, access, and avoiding detection. Here's a
+        deeper look at why you’d want to use one:"
+      />
       <div className="py-28"></div>
       <BusinessProxyUsage bgTexture={false} />
       <div className="py-20"></div>
