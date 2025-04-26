@@ -1,3 +1,4 @@
+import BusinessProxyUsage from "@/modules/dashboard/BusinessProxyUsage";
 import Locations from "@/modules/dashboard/Locations";
 import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
@@ -33,6 +34,8 @@ const RotatingResiPage = () => {
       <div className="py-28"></div>
       <WhyThisProxy />
       <div className="py-28"></div>
+      <BusinessProxyUsage bgTexture={false} />
+      <div className="pt-20"></div>
     </div>
   );
 };

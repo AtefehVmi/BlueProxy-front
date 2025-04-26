@@ -30,7 +30,7 @@ const businessUsages = [
   { title: "Email Protection", icon: EmailIcon },
 ];
 
-const BusinessProxyUsage = () => {
+const BusinessProxyUsage = ({ bgTexture = true }: { bgTexture?: boolean }) => {
   const firstRow = businessUsages.slice(0, 5);
   const secondRow = businessUsages.slice(5, 9);
 
@@ -45,7 +45,7 @@ const BusinessProxyUsage = () => {
 
   return (
     <div className="relative max-w-1512 mx-auto">
-      {mounted ? (
+      {bgTexture && mounted ? (
         currentTheme === "dark" ? (
           <Image
             src={DarkEllipse}
