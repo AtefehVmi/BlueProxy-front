@@ -1,0 +1,17 @@
+import Button from "@/components/Button";
+
+const ContactUs = () => {
+  return (
+    <div className="max-w-1512 mx-auto">
+      <div className="max-w-[1091px] mx-auto rounded-xl bg-contact-bg bg-cover bg-no-repeat py-16 px-14">
+        <div className="flex items-center justify-between">
+          <p className="font-bold text-2xl text-white">
+            Contact Us to claim your free trial
+          </p>
+          <Button>Contact Us</Button>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default ContactUs;

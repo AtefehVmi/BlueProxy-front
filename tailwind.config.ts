@@ -94,6 +94,7 @@ export default {
           "linear-gradient(270deg, rgba(252, 236, 243, 0) 0%, #FCECF3 100%)",
         "green-linear":
           "linear-gradient(270deg, rgba(236, 252, 240, 0) 0%, #ECFCF0 100%)",
+        "contact-bg": "url('/products/contact-bg.png')",
       },
       fontSize: {
         45: ["45px", "59px"],
