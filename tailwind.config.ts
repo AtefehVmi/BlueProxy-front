@@ -17,6 +17,7 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
         deepBlue: "#10141E",
+        deepBlue2: "#1A1A1A",
         lightBlue: "#1290FF",
         lightGreen: "#12FF89",
         lightRed: "#F94C86",
