@@ -57,6 +57,6 @@ instance.interceptors.response.use(
   }
 );
 
-export async function validateTrial(code: string): Promise<any> {
+export async function validateTrial(code: string): Promise<{ valid: boolean }> {
   return await instance.get(`trial/validate/${code}`);
 }
