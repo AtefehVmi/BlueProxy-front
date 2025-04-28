@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
@@ -18,8 +18,6 @@ export const metadata: Metadata = {
   title: "BeyondProxy",
   description:
     "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
-  viewport:
-    "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
   robots: "index",
   openGraph: {
     title: "BeyondProxy",
@@ -38,6 +36,13 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 };
 
 export default function RootLayout({

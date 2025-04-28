@@ -9,15 +9,13 @@ import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
 import TrialStore from "@/modules/Trial/TrialStore";
 import TrialValidator from "@/modules/Trial/Validator";
-import { Metadata } from "next";
+import { Metadata, Viewport } from "next";
 import DashboardImage from "public/bottom-dashboard.png";
 
 export const metadata: Metadata = {
   title: "BeyondProxy",
   description:
     "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
-  viewport:
-    "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
   robots: "index",
   openGraph: {
     title: "BeyondProxy",
