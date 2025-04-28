@@ -5,7 +5,6 @@ import Footer from "@/components/Footer";
 import { ScreenProvider } from "../contexts/ScreenContext";
 import Navbar from "@/components/Navbar/Navbar";
 import { Providers } from "./providers";
-import TrialStore from "@/modules/Trial/TrialStore";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
