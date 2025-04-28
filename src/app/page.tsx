@@ -7,9 +7,8 @@ import Hero from "@/modules/dashboard/Hero";
 import Locations from "@/modules/dashboard/Locations";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
-import TrialStore from "@/modules/Trial/TrialStore";
 import TrialValidator from "@/modules/Trial/Validator";
-import { Metadata, Viewport } from "next";
+import { Metadata } from "next";
 import DashboardImage from "public/bottom-dashboard.png";
 
 export const metadata: Metadata = {
