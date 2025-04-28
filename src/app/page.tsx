@@ -7,6 +7,8 @@ import Hero from "@/modules/dashboard/Hero";
 import Locations from "@/modules/dashboard/Locations";
 import PremiumQualityProxies from "@/modules/dashboard/PremiumQualityProxies";
 import Proxies from "@/modules/dashboard/Proxies";
+import TrialStore from "@/modules/Trial/TrialStore";
+import TrialValidator from "@/modules/Trial/Validator";
 import { Metadata } from "next";
 import DashboardImage from "public/bottom-dashboard.png";
 
@@ -33,9 +35,15 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Home() {
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+}) {
+  const params = await searchParams;
   return (
     <div className="max-w-full mx-auto overflow-hidden px-3 lg:px-0">
+      <TrialValidator params={params} />
       <Hero />
       <div className="py-8"></div>
       <PremiumQualityProxies />
