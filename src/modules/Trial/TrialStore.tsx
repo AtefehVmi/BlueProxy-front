@@ -9,6 +9,10 @@ const TrialStore = ({ code, isValid }: { code?: string; isValid: boolean }) => {
         expires: 2,
         domain: ".beyondproxy.io",
       });
+      Cookies.set("trial", code, {
+        expires: 2,
+        domain: ".nerci.agency",
+      });
     }
   }, [code, isValid]);
 

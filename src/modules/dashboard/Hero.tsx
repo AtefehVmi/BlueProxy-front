@@ -32,6 +32,7 @@ const Hero = () => {
             alt=""
             className="absolute z-0 top-8"
             quality={100}
+            priority
           />
         ) : (
           <Image
@@ -39,6 +40,7 @@ const Hero = () => {
             alt=""
             className="absolute z-0 top-8"
             quality={100}
+            priority
           />
         )
       ) : null}
