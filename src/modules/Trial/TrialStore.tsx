@@ -1,6 +1,11 @@
 "use client";
 import React, { useEffect } from "react";
 import Cookies from "js-cookie";
+import dynamic from "next/dynamic";
+
+const DynamicNoticeModal = dynamic(() => import("../ConfirmationModal"), {
+  loading: () => <p></p>,
+});
 
 const TrialStore = ({ code, isValid }: { code?: string; isValid: boolean }) => {
   useEffect(() => {
@@ -15,6 +20,10 @@ const TrialStore = ({ code, isValid }: { code?: string; isValid: boolean }) => {
       });
     }
   }, [code, isValid]);
+
+  if (isValid) {
+    return <DynamicNoticeModal code={code} open={isValid} />;
+  }
 
   return <></>;
 };

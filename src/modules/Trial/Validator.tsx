@@ -21,8 +21,6 @@ const TrialValidator = async ({
     }
   }
 
-  console.log(code, isValid);
-
   return <TrialStore code={code} isValid={isValid} />;
 };
 
