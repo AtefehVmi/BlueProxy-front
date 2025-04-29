@@ -57,7 +57,7 @@ const Hero = () => {
           </h1>
           <TextXs className="mt-4 text-black/70 dark:text-white/70">
             Unlock Unmatched Speed and Reliability with Our Advanced Ethical
-            Proxy Network – Over 45M+ Proxies and 99.9% Guaranteed Uptime to
+            Proxy Network – Over 90M+ Proxies and 99.9% Guaranteed Uptime to
             Power Your Success!
           </TextXs>
 
