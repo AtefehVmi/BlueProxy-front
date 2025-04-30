@@ -4,7 +4,7 @@ import cn from "@/utils/cn";
 import Image from "next/image";
 import Link from "next/link";
 import LogoIcon from "public/logo.svg";
-import ChevronIcon from "public/icons/chevron-down.svg";
+import ChevronIcon from "public/icons/chevron-down.svg?comp";
 import MenuIcon from "public/icons/menu-icon.svg";
 import DarkMenuIcon from "public/icons/menu-dark.svg";
 import style from "./Navbar.module.css";
@@ -56,10 +56,8 @@ const Navbar = ({ className }: { className?: string }) => {
                 )}
               >
                 <p className="cursor-pointer"> Products</p>
-                <Image
-                  src={ChevronIcon}
-                  alt=""
-                  className={`transition-transform duration-300 ${style.arrow}`}
+                <ChevronIcon
+                  className={`text-foreground transition-transform duration-300 ${style.arrow}`}
                 />
               </div>
             </li>
