@@ -16,7 +16,13 @@ import ThemeToggle from "../ThemeToggle";
 import { useTheme } from "next-themes";
 import DarkLogo from "public/logo-dark.svg";
 
-const Navbar = ({ className }: { className?: string }) => {
+const Navbar = ({
+  hasCookie,
+  className,
+}: {
+  hasCookie: string | undefined;
+  className?: string;
+}) => {
   const { isDesktopScreen } = useScreenContext();
   const [openMenu, setOpenMenu] = useState(false);
   const { theme, resolvedTheme } = useTheme();
@@ -68,20 +74,30 @@ const Navbar = ({ className }: { className?: string }) => {
               <a href="#locations">Locations</a>
             </li>
             <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
-              <a href="#contactus">Contact Us</a>
+              <a href={"https://t.me/beyondproxysupport"} target="_blank">
+                Contact Us
+              </a>
             </li>
           </ul>
         </nav>
-
-        <div className="flex gap-6">
-          <Link href={"https://dashboard.beyondproxy.io"}>
-            <Button>Login</Button>
-          </Link>
-          <Link href={"https://dashboard.beyondproxy.io"}>
-            <Button variant="secondary">Register</Button>
-          </Link>
-          <ThemeToggle />
-        </div>
+        {hasCookie ? (
+          <div className="flex gap-6">
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button>Dashboard</Button>
+            </Link>
+            <ThemeToggle />
+          </div>
+        ) : (
+          <div className="flex gap-6">
+            <Link href={"https://dashboard.beyondproxy.io"}>
+              <Button>Login</Button>
+            </Link>
+            <Link href={"https://dashboard.beyondproxy.io/sign-up"}>
+              <Button variant="secondary">Register</Button>
+            </Link>
+            <ThemeToggle />
+          </div>
+        )}
       </div>
     </header>
   ) : (

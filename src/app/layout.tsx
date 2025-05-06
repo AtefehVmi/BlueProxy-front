@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { ScreenProvider } from "../contexts/ScreenContext";
 import Navbar from "@/components/Navbar/Navbar";
 import { Providers } from "./providers";
+import { cookies } from "next/headers";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -44,17 +45,19 @@ export const viewport: Viewport = {
   userScalable: false,
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const hasCookie = (await cookies()).get("accessToken")?.value;
+
   return (
     <html lang="en">
       <body className={`${instrumentSans.variable} antialiased`}>
         <Providers>
           <ScreenProvider>
-            <Navbar className="mt-8 px-3 lg:px-0" />
+            <Navbar className="mt-8 px-3 lg:px-0" hasCookie={hasCookie} />
             <main>{children}</main>
             <Footer />
           </ScreenProvider>
