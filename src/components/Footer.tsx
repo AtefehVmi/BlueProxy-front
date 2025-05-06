@@ -17,8 +17,8 @@ const navigation = [
 ];
 
 const services = [
-  { name: "Residential Proxies", href: "" },
-  { name: "ISP Proxies", href: "" },
+  { name: "Residential Proxies", href: "/products/rotating-residential" },
+  { name: "ISP Proxies", href: "/products/isp" },
   { name: "Datacenter Proxies", href: "" },
 ];
 

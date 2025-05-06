@@ -55,7 +55,7 @@ const Navbar = ({ className }: { className?: string }) => {
                   "flex gap-1.5 items-center hover:text-black/70 dark:hover:text-white"
                 )}
               >
-                <p className="cursor-pointer"> Products</p>
+                <p className="cursor-pointer">Proxies</p>
                 <ChevronIcon
                   className={`text-foreground transition-transform duration-300 ${style.arrow}`}
                 />
