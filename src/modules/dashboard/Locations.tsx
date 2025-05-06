@@ -90,7 +90,9 @@ const Locations: React.FC<Props> = ({ title, btnText, bgTexture = false }) => {
         </div>
 
         <div className="flex items-center justify-center mt-12">
-          <Button variant="secondary">{btnText ?? "View More"}</Button>
+          <Button href={"/locations"} variant="secondary">
+            {btnText ?? "View More"}
+          </Button>
         </div>
       </div>
     </div>

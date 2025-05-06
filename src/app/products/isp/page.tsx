@@ -23,6 +23,10 @@ const IspPage = () => {
   return (
     <div className="max-w-full mx-auto overflow-hidden px-3 lg:px-0">
       <ProductHero
+        firstBtnText="Buy Now"
+        firstBtnUrl="https://dashboard.beyondproxy.io"
+        secBtnText="Pricing"
+        secBtnUrl="https://dashboard.beyondproxy.io"
         title="ISP Proxies: Unlock the Web with Static Residential Proxies"
         desc="Enjoy consistent IP addresses, real-user legitimacy, and unbeatable access to geo-restricted or protected content."
         image={IspImage}

@@ -23,6 +23,10 @@ const RotatingResiPage = () => {
   return (
     <div className="max-w-full mx-auto overflow-hidden px-3 lg:px-0">
       <ProductHero
+        firstBtnText="Buy Now"
+        firstBtnUrl="https://dashboard.beyondproxy.io"
+        secBtnText="Pricing"
+        secBtnUrl="https://dashboard.beyondproxy.io"
         title="Residential Proxies: The Ultimate Guide to Anonymous Browsing"
         desc="Leverage Real IP Addresses for Seamless, Undetectable Web Scraping & Automation"
         image={ResidentialImage}

@@ -10,9 +10,27 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
 
-type Props = { title: string; desc: string; image: StaticImageData };
+type Props = {
+  title: string;
+  desc: string;
+  image: StaticImageData;
+  darkImage?: StaticImageData;
+  firstBtnText: string;
+  firstBtnUrl: string;
+  secBtnText: string;
+  secBtnUrl: string;
+};
 
-const ProductHero: React.FC<Props> = ({ title, desc, image }) => {
+const ProductHero: React.FC<Props> = ({
+  title,
+  desc,
+  image,
+  darkImage,
+  firstBtnText,
+  firstBtnUrl,
+  secBtnText,
+  secBtnUrl,
+}) => {
   const { theme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
@@ -55,27 +73,42 @@ const ProductHero: React.FC<Props> = ({ title, desc, image }) => {
           </TextXs>
 
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-6 mt-8 whitespace-nowrap">
-            <Link href={"https://dashboard.beyondproxy.io"}>
-              <Button className="px-6 py-3">Buy Now</Button>
+            <Link href={firstBtnUrl}>
+              <Button className="px-6 py-3">{firstBtnText}</Button>
             </Link>
-            <Link href={"https://dashboard.beyondproxy.io"}>
+            <Link href={secBtnUrl}>
               <Button variant="secondary" className="px-7 py-3">
-                Pricing
+                {secBtnText}
               </Button>
             </Link>
           </div>
         </div>
         <div className="z-10 lg:-mr-56">
-          <Image
-            src={image}
-            quality={100}
-            priority
-            width={1020}
-            height={558}
-            unoptimized
-            className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
-            alt="dashboard image"
-          />
+          {mounted ? (
+            currentTheme === "dark" ? (
+              <Image
+                src={darkImage ?? image}
+                quality={100}
+                priority
+                width={1020}
+                height={558}
+                unoptimized
+                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
+                alt="dashboard image"
+              />
+            ) : (
+              <Image
+                src={image}
+                quality={100}
+                priority
+                width={1020}
+                height={558}
+                unoptimized
+                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
+                alt="dashboard image"
+              />
+            )
+          ) : null}
         </div>
       </div>
     </div>
