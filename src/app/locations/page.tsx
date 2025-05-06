@@ -1,6 +1,7 @@
 import ProductHero from "@/modules/Products/ProductHero";
 import HeroImage from "public/locations/hero-image.png";
 import HeroDarkImage from "public/locations/hero-dark.png";
+import PremiumQuality from "@/modules/Locations/PremiumQuality";
 
 const Locations = () => {
   return (
@@ -16,6 +17,8 @@ const Locations = () => {
         desc="Choose the right geographic IP to unlock content, boost performance, and stay undetected worldwide."
       />
       <div className="py-9"></div>
+      <PremiumQuality />
+      <div className="py-6"></div>
     </div>
   );
 };
