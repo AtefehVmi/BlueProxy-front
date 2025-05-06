@@ -13,6 +13,9 @@ import ShieldIcon from "public/icons/shield.svg";
 import IspImage1 from "public/products/isp-first.png";
 import IspImage2 from "public/products/isp-second.png";
 import IspImage3 from "public/products/isp-third.png";
+import IspDarkImage1 from "public/products/isp-first-dark.png";
+import IspDarkImage2 from "public/products/isp-second-dark.png";
+import IspDarkImage3 from "public/products/isp-third-dark.png";
 import FastIcon from "public/icons/time-fast.svg";
 import MapIcon from "public/icons/marker.svg";
 
@@ -72,6 +75,7 @@ const IspPage = () => {
           {
             id: 0,
             image: IspImage1,
+            darkImage: IspDarkImage1,
             icon: ShieldIcon,
             title: "Trusted Like a Real User",
             features: [
@@ -82,6 +86,7 @@ const IspPage = () => {
           {
             id: 1,
             image: IspImage2,
+            darkImage: IspDarkImage2,
             icon: FastIcon,
             title: "Faster Than Traditional Residential Proxies",
             features: [
@@ -91,6 +96,7 @@ const IspPage = () => {
           {
             id: 2,
             image: IspImage3,
+            darkImage: IspDarkImage3,
             icon: MapIcon,
             title: "Ideal for Location-Specific Access",
             features: [

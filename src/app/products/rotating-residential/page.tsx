@@ -13,6 +13,7 @@ import RotatingImage1 from "public/products/rotating-first.png";
 import RotatingImage2 from "public/products/rotating-second.png";
 import RotatingImage3 from "public/products/rotating-third.png";
 import RotatingImageDark1 from "public/products/rotating-first-dark.png";
+import RotatingImageDark2 from "public/products/rotating-second-dark.png";
 import RotatingImageDark3 from "public/products/rotating-third-dark.png";
 import ShieldIcon from "public/icons/shield.svg";
 import BotsIcon from "public/icons/bots.svg";
@@ -86,6 +87,7 @@ const RotatingResiPage = () => {
           {
             id: 1,
             image: RotatingImage2,
+            darkImage: RotatingImageDark2,
             icon: BotsIcon,
             title: "Better for Bots & Automation",
             features: [
