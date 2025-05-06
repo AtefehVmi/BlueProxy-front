@@ -92,7 +92,7 @@ const Navbar = ({
             <Link href={"https://dashboard.beyondproxy.io"}>
               <Button>Login</Button>
             </Link>
-            <Link href={"https://dashboard.beyondproxy.io"}>
+            <Link href={"https://dashboard.beyondproxy.io/sign-up"}>
               <Button variant="secondary">Register</Button>
             </Link>
             <ThemeToggle />
