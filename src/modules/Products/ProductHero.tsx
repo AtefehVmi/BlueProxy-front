@@ -4,21 +4,43 @@ import Button from "@/components/Button";
 import TextXs from "@/components/Typography/TextXs";
 import Image, { StaticImageData } from "next/image";
 import TextureImage from "public/hero-texture.png";
+import DarkTextureImage from "public/her-texture-dark.png";
 import cn from "@/utils/cn";
 import Link from "next/link";
-import React from "react";
+import React, { useEffect, useState } from "react";
+import { useTheme } from "next-themes";
 
 type Props = { title: string; desc: string; image: StaticImageData };
 
 const ProductHero: React.FC<Props> = ({ title, desc, image }) => {
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
+
   return (
     <div className="relative max-w-1512 mx-auto">
-      <Image
-        src={TextureImage}
-        alt=""
-        className="absolute z-0 top-8"
-        quality={100}
-      />
+      {mounted ? (
+        currentTheme === "dark" ? (
+          <Image
+            src={DarkTextureImage}
+            alt=""
+            className="absolute z-0 top-8"
+            quality={100}
+          />
+        ) : (
+          <Image
+            src={TextureImage}
+            alt=""
+            className="absolute z-0 top-8"
+            quality={100}
+          />
+        )
+      ) : null}
 
       <div
         className={cn(

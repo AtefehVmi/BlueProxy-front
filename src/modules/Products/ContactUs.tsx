@@ -8,7 +8,7 @@ const ContactUs = () => {
           <p className="font-bold text-2xl text-white">
             Contact Us to claim your free trial
           </p>
-          <Button>Contact Us</Button>
+          <Button variant="secondary">Contact Us</Button>
         </div>
       </div>
     </div>

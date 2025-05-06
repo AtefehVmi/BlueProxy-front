@@ -7,11 +7,13 @@ import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
 import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
-import ResidentialImage from "public/products/proxy-dashboard.png";
+import ResidentialImage from "public/products/rotating.png";
 import RotatingImage from "public/products/rotating.jpg";
 import RotatingImage1 from "public/products/rotating-first.png";
 import RotatingImage2 from "public/products/rotating-second.png";
 import RotatingImage3 from "public/products/rotating-third.png";
+import RotatingImageDark1 from "public/products/rotating-first-dark.png";
+import RotatingImageDark3 from "public/products/rotating-third-dark.png";
 import ShieldIcon from "public/icons/shield.svg";
 import BotsIcon from "public/icons/bots.svg";
 import GeoIcon from "public/icons/geo.svg";
@@ -72,6 +74,7 @@ const RotatingResiPage = () => {
           {
             id: 0,
             image: RotatingImage1,
+            darkImage: RotatingImageDark1,
             icon: ShieldIcon,
             title: "Avoid Detection & Bans",
             features: [
@@ -93,6 +96,7 @@ const RotatingResiPage = () => {
           {
             id: 2,
             image: RotatingImage3,
+            darkImage: RotatingImageDark3,
             icon: GeoIcon,
             title: "Bypass Geo-Restrictions",
             features: [
@@ -113,7 +117,7 @@ const RotatingResiPage = () => {
       <div className="py-20"></div>
       <Trust title="ThrustWorthy Residential Proxy" />
       <div className="py-20"></div>
-      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 mb-14"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-14"></div>
       <DashboardSignIn
         chevron={false}
         image={RotatingImage}

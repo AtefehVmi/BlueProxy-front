@@ -27,7 +27,7 @@ const Plan: React.FC<PlanProps> = ({
   return (
     <div
       className={cn(
-        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 dark:border-border-dark-400 lg:max-w-[269px]"
+        "relative p-3 border rounded-lg shadow-feature-card border-border-gray/70 dark:border-border-dark-400/70 lg:max-w-[269px]"
       )}
     >
       {bookmark && (
@@ -80,7 +80,9 @@ const Plan: React.FC<PlanProps> = ({
 
       <div className="mt-3 flex items-center justify-between">
         <p className="text-grey3 font-medium text-xs">Use Coupon Code</p>
-        <p className="font-semibold text-xs text-deepBlue2">Beyondproxy20s</p>
+        <p className="font-semibold text-xs text-deepBlue2 dark:text-grey4">
+          Beyondproxy20s
+        </p>
       </div>
     </div>
   );

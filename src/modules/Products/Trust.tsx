@@ -8,15 +8,19 @@ import UserImage4 from "public/products/fourth-user.png";
 
 const Trust = ({ title }: { title: string }) => {
   return (
-    <div className="border border-lightBlue6 bg-lightBlue4">
+    <div className="border border-lightBlue6 bg-lightBlue4 dark:bg-dark-200 dark:border-border-dark-300">
       <div className="mt-20 max-w-1040 mx-auto text-center">
         <p className="text-10 font-medium text-primary-dark">
           Unique Proxies, Ultimate Performance
         </p>
-        <p className="mt-5 text-black font-medium text-3xl">{title}</p>
-        <TextSm className="mt-3 text-black/70">+10,000 Clients Trust Us</TextSm>
+        <p className="mt-5 text-black dark:text-white font-medium text-3xl">
+          {title}
+        </p>
+        <TextSm className="mt-3 text-black/70 dark:text-white/70">
+          +10,000 Clients Trust Us
+        </TextSm>
 
-        <div className="mt-16 bg-lightBlue2 border border-lightBlue6 overflow-hidden rounded-lg relative mb-14">
+        <div className="mt-16 bg-lightBlue2 dark:bg-dark border border-lightBlue6 dark:border-border-dark-300 overflow-hidden rounded-lg relative mb-14">
           <div
             className={cn(
               "absolute top-10 left-0 w-24 h-[420px] dark:bg-services-dark bg-blue-linear"

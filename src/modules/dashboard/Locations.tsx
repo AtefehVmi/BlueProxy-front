@@ -1,10 +1,14 @@
+"use client";
+
 import Button from "@/components/Button";
 import TextSm from "@/components/Typography/TextSm";
 import TextXs from "@/components/Typography/TextXs";
 import cn from "@/utils/cn";
 import Image from "next/image";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import TextureImage from "public/features-texture.png";
+import DarkTextureImage from "public/dark-features-texture.png";
+import { useTheme } from "next-themes";
 
 const locations = [
   { name: "United Kingdom", flag: "GB", number: "648,185" },
@@ -24,17 +28,37 @@ const locations = [
 type Props = { title?: string; btnText?: string; bgTexture?: boolean };
 
 const Locations: React.FC<Props> = ({ title, btnText, bgTexture = false }) => {
+  const { theme, resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const currentTheme = resolvedTheme || theme;
+
   return (
     <div id="locations" className="max-w-1512 mx-auto relative z-0">
-      {bgTexture && (
-        <Image
-          src={TextureImage}
-          alt=""
-          width={1569}
-          className="absolute -top-56 left-24 -z-10"
-          quality={100}
-        />
-      )}
+      {bgTexture &&
+        (mounted ? (
+          currentTheme === "dark" ? (
+            <Image
+              src={DarkTextureImage}
+              alt=""
+              width={1569}
+              className="absolute -top-56 left-24 -z-10"
+              quality={100}
+            />
+          ) : (
+            <Image
+              src={TextureImage}
+              alt=""
+              width={1569}
+              className="absolute -top-56 left-24 -z-10"
+              quality={100}
+            />
+          )
+        ) : null)}
 
       <div className="max-w-[982px] mx-auto">
         <h2 className="text-3xl text-center font-medium">

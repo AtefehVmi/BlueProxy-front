@@ -108,7 +108,7 @@ const IspPage = () => {
       <div className="py-20"></div>
       <Trust title="ThrustWorthy ISP Proxy" />
       <div className="py-20"></div>
-      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 mb-14"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-14"></div>
       <DashboardSignIn
         chevron={false}
         image={ISPImage}
