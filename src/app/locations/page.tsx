@@ -4,6 +4,7 @@ import HeroDarkImage from "public/locations/hero-dark.png";
 import PremiumQuality from "@/modules/Locations/PremiumQuality";
 import Location from "./Location";
 import Trust from "@/modules/Products/Trust";
+import SearchLocation from "@/modules/Locations/SearchLocation";
 
 const Locations = () => {
   return (
@@ -21,6 +22,8 @@ const Locations = () => {
       <div className="py-9"></div>
       <PremiumQuality />
       <div className="py-6"></div>
+      <SearchLocation />
+      <div className="py-16"></div>
       <Location
         bgTexture={true}
         location="Asia"

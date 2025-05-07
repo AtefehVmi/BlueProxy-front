@@ -85,6 +85,7 @@ export default {
         "tab-shadow": "0px 7px 1.5px -6px #D6D6D62B",
         "dark-button":
           "0px 8px 13px -6px #10141E4A, 0px 1px 0px 0px #FFFFFF, 0px 4px 4.4px 0px #242424",
+        "search-input": "0px 0px 12px 0px #82828240",
       },
       backgroundImage: {
         "services-dark":
