@@ -3,6 +3,7 @@ import HeroImage from "public/locations/hero-image.png";
 import HeroDarkImage from "public/locations/hero-dark.png";
 import PremiumQuality from "@/modules/Locations/PremiumQuality";
 import Location from "./Location";
+import Trust from "@/modules/Products/Trust";
 
 const Locations = () => {
   return (
@@ -78,6 +79,10 @@ const Locations = () => {
           { name: "Sweden", flag: "SE", number: "51,662" },
         ]}
       />
+      <div className="py-12"></div>
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-24"></div>
+      <Trust title="ThrustWorthy ISP Proxy" />
+      <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 my-24"></div>
     </div>
   );
 };
