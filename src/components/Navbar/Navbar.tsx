@@ -15,6 +15,7 @@ import HamburgerMenu from "./HamburgerMenu";
 import ThemeToggle from "../ThemeToggle";
 import { useTheme } from "next-themes";
 import DarkLogo from "public/logo-dark.svg";
+import ProxiesMenu from "./ProxiesMenu";
 
 const Navbar = ({
   hasCookie,
@@ -64,6 +65,9 @@ const Navbar = ({
                 <p className="cursor-pointer">Proxies</p>
                 <ChevronIcon
                   className={`text-foreground transition-transform duration-300 ${style.arrow}`}
+                />
+                <ProxiesMenu
+                  className={`absolute top-4 left-0 ${style.proxyMenu}`}
                 />
               </div>
             </li>

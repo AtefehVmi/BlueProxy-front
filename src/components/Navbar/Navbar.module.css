@@ -1,11 +1,11 @@
-.li:hover .productMenu,
-.productMenu:hover {
+.li:hover .proxyMenu,
+.proxyMenu:hover {
   display: block;
 }
 
 .li:hover .arrow {
   transform: rotate(180deg);
 }
-.productMenu {
+.proxyMenu {
   display: none;
 }
