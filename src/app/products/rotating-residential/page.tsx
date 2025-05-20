@@ -9,7 +9,8 @@ import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import ResidentialImage from "public/products/rotating-light.png";
 import ResidentialImageDark from "public/products/rotating-dark.png";
-import RotatingImage from "public/products/rotating.jpg";
+import RotatingImage from "public/products/rotating-dash.png";
+import RotatingImageDark from "public/products/rotating-dash-dark.png";
 import RotatingImage1 from "public/products/rotating-first.png";
 import RotatingImage2 from "public/products/rotating-second.png";
 import RotatingImage3 from "public/products/rotating-third.png";
@@ -127,6 +128,7 @@ const RotatingResiPage = () => {
       <div className="py-20"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-14"></div>
       <DashboardSignIn
+        darkImage={RotatingImageDark}
         chevron={false}
         image={RotatingImage}
         btnLink=""

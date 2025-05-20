@@ -10,6 +10,7 @@ import Proxies from "@/modules/dashboard/Proxies";
 import TrialValidator from "@/modules/Trial/Validator";
 import { Metadata } from "next";
 import DashboardImage from "public/bottom-dashboard.png";
+import DarkDashImage from "public/dashboard-dark.png";
 
 export const metadata: Metadata = {
   title: "BeyondProxy",
@@ -58,6 +59,7 @@ export default async function Home({
       <div className="py-12"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200"></div>
       <DashboardSignIn
+        darkImage={DarkDashImage}
         btnLink="https://dashboard.beyondproxy.io"
         title="A Refreshed, Easy-to-Use Dashboard"
         btnText="Sign in Now"

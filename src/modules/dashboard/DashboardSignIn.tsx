@@ -5,7 +5,6 @@ import TextSm from "@/components/Typography/TextSm";
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
 import ChevronIcon from "public/icons/chevron-right.svg";
-import DarkDashImage from "public/dashboard-dark.png";
 import { useTheme } from "next-themes";
 import React, { useEffect, useState } from "react";
 
@@ -15,6 +14,7 @@ type Props = {
   btnLink: string;
   image: StaticImageData;
   chevron?: boolean;
+  darkImage: StaticImageData;
 };
 
 const DashboardSignIn: React.FC<Props> = ({
@@ -22,6 +22,7 @@ const DashboardSignIn: React.FC<Props> = ({
   btnLink,
   btnText,
   image,
+  darkImage,
   chevron = true,
 }) => {
   const { theme, resolvedTheme } = useTheme();
@@ -37,13 +38,7 @@ const DashboardSignIn: React.FC<Props> = ({
     <div className="max-w-1512 mx-auto relative mb-60 lg:mb-0">
       {mounted ? (
         currentTheme === "dark" ? (
-          <Image
-            unoptimized
-            src={DarkDashImage}
-            alt=""
-            priority
-            quality={100}
-          />
+          <Image unoptimized src={darkImage} alt="" priority quality={100} />
         ) : (
           <Image unoptimized src={image} alt="" priority quality={100} />
         )

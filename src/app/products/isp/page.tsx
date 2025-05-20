@@ -9,7 +9,8 @@ import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import IspImage from "public/products/isp-light.png";
 import IspImageDark from "public/products/isp-dark.png";
-import ISPImage from "public/products/isp.jpg";
+import ISPImage from "public/products/isp-dash.png";
+import ISPImageDark from "public/products/isp-dash-dark.png";
 import ShieldIcon from "public/icons/shield.svg";
 import IspImage1 from "public/products/isp-first.png";
 import IspImage2 from "public/products/isp-second.png";
@@ -122,6 +123,7 @@ const IspPage = () => {
       <div className="py-20"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-14"></div>
       <DashboardSignIn
+        darkImage={ISPImageDark}
         chevron={false}
         image={ISPImage}
         btnLink=""

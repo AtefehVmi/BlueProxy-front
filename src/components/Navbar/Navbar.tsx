@@ -38,7 +38,7 @@ const Navbar = ({
   return isDesktopScreen ? (
     <header className={cn("z-40 m-auto w-full", className)}>
       <div className="mx-auto max-w-1310 flex items-center justify-between">
-        <Link href={""}>
+        <Link href={"/"}>
           {mounted ? (
             currentTheme === "dark" ? (
               <Image src={DarkLogo} alt="logo" quality={100} />
