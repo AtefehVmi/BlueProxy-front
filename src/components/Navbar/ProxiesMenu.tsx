@@ -22,7 +22,7 @@ const ProxiesMenu = ({ className }: { className?: string }) => {
       >
         <div className="py-3 flex flex-col gap-2.5">
           {proxyItems.map((proxy, index) => {
-            const isActive = pathname.includes(proxy.href);
+            const isActive = pathname === proxy.href;
             const isLast = index === proxyItems.length - 1;
 
             return (
@@ -30,10 +30,11 @@ const ProxiesMenu = ({ className }: { className?: string }) => {
                 key={index}
                 href={proxy.href}
                 className={cn(
-                  isActive && "text-primary-dark",
+                  "text-xs hover:text-primary-dark relative px-3",
                   !isLast &&
-                    " border-b border-[#EDEDED] dark:border-border-dark-300 pb-2.5",
-                  "text-xs text-[#4D4D4D] dark:text-white/50 hover:text-primary-dark relative px-3"
+                    "border-b border-[#EDEDED] dark:border-border-dark-300 pb-2.5",
+                  "text-[#4D4D4D] dark:text-white/50",
+                  isActive && "text-primary-dark dark:text-primary-dark"
                 )}
               >
                 {isActive && (

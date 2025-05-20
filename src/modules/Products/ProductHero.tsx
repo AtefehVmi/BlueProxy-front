@@ -14,7 +14,7 @@ type Props = {
   title: string;
   desc: string;
   image: StaticImageData;
-  darkImage?: StaticImageData;
+  darkImage: StaticImageData;
   firstBtnText: string;
   firstBtnUrl: string;
   secBtnText: string;
@@ -87,7 +87,7 @@ const ProductHero: React.FC<Props> = ({
           {mounted ? (
             currentTheme === "dark" ? (
               <Image
-                src={darkImage ?? image}
+                src={darkImage}
                 quality={100}
                 priority
                 width={1020}

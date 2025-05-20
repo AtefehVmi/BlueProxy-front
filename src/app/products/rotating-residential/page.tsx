@@ -7,7 +7,8 @@ import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
 import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
-import ResidentialImage from "public/products/rotating.png";
+import ResidentialImage from "public/products/rotating-light.png";
+import ResidentialImageDark from "public/products/rotating-dark.png";
 import RotatingImage from "public/products/rotating.jpg";
 import RotatingImage1 from "public/products/rotating-first.png";
 import RotatingImage2 from "public/products/rotating-second.png";
@@ -23,6 +24,7 @@ const RotatingResiPage = () => {
   return (
     <div className="max-w-full mx-auto overflow-hidden px-3 lg:px-0">
       <ProductHero
+        darkImage={ResidentialImageDark}
         firstBtnText="Buy Now"
         firstBtnUrl="https://dashboard.beyondproxy.io"
         secBtnText="Pricing"

@@ -7,7 +7,8 @@ import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
 import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
-import IspImage from "public/products/proxy-dashboard.png";
+import IspImage from "public/products/isp-light.png";
+import IspImageDark from "public/products/isp-dark.png";
 import ISPImage from "public/products/isp.jpg";
 import ShieldIcon from "public/icons/shield.svg";
 import IspImage1 from "public/products/isp-first.png";
@@ -23,6 +24,7 @@ const IspPage = () => {
   return (
     <div className="max-w-full mx-auto overflow-hidden px-3 lg:px-0">
       <ProductHero
+        darkImage={IspImageDark}
         firstBtnText="Buy Now"
         firstBtnUrl="https://dashboard.beyondproxy.io"
         secBtnText="Pricing"
