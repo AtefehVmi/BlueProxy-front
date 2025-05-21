@@ -2,6 +2,7 @@
 
 import Button from "@/components/Button";
 import { useTheme } from "next-themes";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const ContactUs = () => {
@@ -21,17 +22,19 @@ const ContactUs = () => {
           <p className="font-bold text-2xl text-white">
             Contact Us to claim your free trial
           </p>
-          <Button
-            variant={
-              mounted
-                ? currentTheme === "dark"
-                  ? "secondary"
+          <Link href={"https://t.me/beyondproxysupport"} target="_blank">
+            <Button
+              variant={
+                mounted
+                  ? currentTheme === "dark"
+                    ? "secondary"
+                    : "primary"
                   : "primary"
-                : "primary"
-            }
-          >
-            Contact Us
-          </Button>
+              }
+            >
+              Contact Us
+            </Button>
+          </Link>
         </div>
       </div>
     </div>

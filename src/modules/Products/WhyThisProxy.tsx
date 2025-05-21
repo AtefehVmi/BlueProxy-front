@@ -70,6 +70,7 @@ const WhyThisProxy: React.FC<Props> = ({ title, desc, tabs }) => {
           {mounted ? (
             currentTheme === "dark" ? (
               <Image
+                unoptimized
                 key={tabs[activeIndex].id}
                 quality={100}
                 src={tabs[activeIndex].darkImage ?? tabs[activeIndex].image}
@@ -78,6 +79,7 @@ const WhyThisProxy: React.FC<Props> = ({ title, desc, tabs }) => {
               />
             ) : (
               <Image
+                unoptimized
                 key={tabs[activeIndex].id}
                 quality={100}
                 src={tabs[activeIndex].image}

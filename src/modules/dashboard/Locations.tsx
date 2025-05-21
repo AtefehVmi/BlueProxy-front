@@ -11,18 +11,18 @@ import DarkTextureImage from "public/dark-features-texture.png";
 import { useTheme } from "next-themes";
 
 const locations = [
-  { name: "United Kingdom", flag: "GB", number: "648,185" },
-  { name: "Japan", flag: "JP", number: "156,111" },
-  { name: "Canada", flag: "CA", number: "617,181" },
-  { name: "Australlia", flag: "AU", number: "159,018" },
-  { name: "United States", flag: "US", number: "1,593,005" },
-  { name: "Netherlands", flag: "NL", number: "351,067" },
-  { name: "France", flag: "FR", number: "677,162" },
-  { name: "Italy", flag: "IT", number: "85,761" },
-  { name: "Canada", flag: "CA", number: "2,491,064" },
-  { name: "Spain", flag: "ES", number: "683,195" },
-  { name: "South Korea", flag: "KR", number: "1,742,016" },
-  { name: "Sweden", flag: "SE", number: "51,662" },
+  { name: "United States", flag: "US", number: "1,450,886" },
+  { name: "Germany", flag: "DU", number: "439,883" },
+  { name: "United Kingdom", flag: "GB", number: "421,770" },
+  { name: "France", flag: "FR", number: "418,633" },
+  { name: "Canada", flag: "CA", number: "373,796" },
+  { name: "Brazil", flag: "BR", number: "908,824" },
+  { name: "Spain", flag: "ES", number: "781,766" },
+  { name: "Italy", flag: "IT", number: "393,154" },
+  { name: "Vietnam", flag: "VI", number: "460,712" },
+  { name: "Philippines", flag: "PH", number: "545,729" },
+  { name: "Poland", flag: "PO", number: "374,871" },
+  { name: "Japan", flag: "JP", number: "487,067" },
 ];
 
 type Props = { title?: string; btnText?: string; bgTexture?: boolean };

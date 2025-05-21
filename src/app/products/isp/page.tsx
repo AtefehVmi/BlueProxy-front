@@ -5,7 +5,6 @@ import ContactUs from "@/modules/Products/ContactUs";
 import ProductDesc from "@/modules/Products/ProductDesc";
 import ProductHero from "@/modules/Products/ProductHero";
 import ProxyPlans from "@/modules/Products/ProxyPlans";
-import Trust from "@/modules/Products/Trust";
 import WhyThisProxy from "@/modules/Products/WhyThisProxy";
 import IspImage from "public/products/isp-light.png";
 import IspImageDark from "public/products/isp-dark.png";
@@ -115,8 +114,6 @@ const IspPage = () => {
       <BusinessProxyUsage bgTexture={false} />
       <div className="py-20"></div>
       <ContactUs />
-      <div className="py-20"></div>
-      <Trust title="ThrustWorthy ISP Proxy" />
       <div className="py-20"></div>
       <div className="max-w-[1352px] mx-auto h-px bg-lightBlue5 dark:bg-dark-200 mb-14"></div>
       <DashboardSignIn
