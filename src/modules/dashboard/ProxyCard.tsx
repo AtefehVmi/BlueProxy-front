@@ -4,7 +4,7 @@ import TextXs from "@/components/Typography/TextXs";
 import cn from "@/utils/cn";
 import Image from "next/image";
 import React from "react";
-import BookmarkImage from "public/proxy-tag.png";
+import BookmarkImage from "public/proxy-tag.svg";
 import Link from "next/link";
 
 interface ProxyCardProps {

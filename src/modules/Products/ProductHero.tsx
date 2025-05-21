@@ -86,27 +86,31 @@ const ProductHero: React.FC<Props> = ({
         <div className="z-10 lg:-mr-56">
           {mounted ? (
             currentTheme === "dark" ? (
-              <Image
-                src={darkImage}
-                quality={100}
-                priority
-                width={1020}
-                height={558}
-                unoptimized
-                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
-                alt="dashboard image"
-              />
+              <div className="border rounded-xl border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70">
+                <Image
+                  src={darkImage}
+                  quality={100}
+                  priority
+                  width={1020}
+                  height={558}
+                  unoptimized
+                  className="rounded-xl m-3"
+                  alt="dashboard image"
+                />
+              </div>
             ) : (
-              <Image
-                src={image}
-                quality={100}
-                priority
-                width={1020}
-                height={558}
-                unoptimized
-                className="border p-3 rounded-lg border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70"
-                alt="dashboard image"
-              />
+              <div className="border rounded-xl border-border-grey-4 dark:border-border-dark-700 bg-grey5/70 dark:bg-dark-400/70">
+                <Image
+                  src={image}
+                  quality={100}
+                  priority
+                  width={1020}
+                  height={558}
+                  unoptimized
+                  className="rounded-xl m-3"
+                  alt="dashboard image"
+                />
+              </div>
             )
           ) : null}
         </div>

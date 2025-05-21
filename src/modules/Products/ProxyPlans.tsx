@@ -4,10 +4,11 @@ import Plan from "./Plan";
 
 type Plans = {
   plan: string;
-  perPlan: string;
+  perPlan?: string;
   desc: string;
   totalPrice: number;
-  tag: string;
+  tag?: string;
+  bookmark: boolean;
 };
 
 type Props = { title: string; plans: Plans[] };
@@ -32,6 +33,7 @@ const ProxyPlans: React.FC<Props> = ({ title, plans }) => {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 lg:mt-0">
         {plans.map((plan, index) => (
           <Plan
+            bookmark={plan.bookmark}
             key={index}
             plan={plan.plan}
             perPlan={plan.perPlan}

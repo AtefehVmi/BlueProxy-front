@@ -54,22 +54,19 @@ const IspPage = () => {
         plans={[
           {
             plan: "1 Days",
-            perPlan: "12 May 2025",
-            tag: "/Date",
+            bookmark: true,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
             totalPrice: 3.5,
           },
           {
             plan: "30 Days",
-            perPlan: "12 May 2025",
-            tag: "/Date",
+            bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
             totalPrice: 12.5,
           },
           {
             plan: "60 Days",
-            perPlan: "12 May 2025",
-            tag: "/Date",
+            bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
             totalPrice: 20.5,
           },
