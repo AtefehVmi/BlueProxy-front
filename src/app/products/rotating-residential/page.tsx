@@ -28,7 +28,7 @@ const RotatingResiPage = () => {
         firstBtnText="Buy Now"
         firstBtnUrl="https://dashboard.beyondproxy.io"
         secBtnText="Pricing"
-        secBtnUrl="https://dashboard.beyondproxy.io"
+        secBtnUrl="#pricing"
         title="Residential Proxies: The Ultimate Guide to Anonymous Browsing"
         desc="Leverage Real IP Addresses for Seamless, Undetectable Web Scraping & Automation"
         image={ResidentialImage}

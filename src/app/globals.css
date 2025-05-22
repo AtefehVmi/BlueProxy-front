@@ -12,6 +12,10 @@
   --background: #0b0b0b;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   color: var(--foreground);
   background: var(--background);

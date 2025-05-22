@@ -26,9 +26,9 @@ const IspPage = () => {
       <ProductHero
         darkImage={IspImageDark}
         firstBtnText="Buy Now"
-        firstBtnUrl="https://dashboard.beyondproxy.io"
+        firstBtnUrl="https://dashboard.beyondproxy.io/isp-proxies/purchase"
         secBtnText="Pricing"
-        secBtnUrl="https://dashboard.beyondproxy.io"
+        secBtnUrl="#pricing"
         title="ISP Proxies: Unlock the Web with Static Residential Proxies"
         desc="Enjoy consistent IP addresses, real-user legitimacy, and unbeatable access to geo-restricted or protected content."
         image={IspImage}
