@@ -53,21 +53,21 @@ const IspPage = () => {
         plans={[
           {
             plan: "1 Days",
-            bookmark: true,
+            bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 3.5,
+            totalPrice: 4.0,
           },
           {
             plan: "30 Days",
-            bookmark: false,
+            bookmark: true,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 12.5,
+            totalPrice: 8.0,
           },
           {
             plan: "60 Days",
             bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 20.5,
+            totalPrice: 16.0,
           },
         ]}
         title="Buy ISP Proxy Plan"
@@ -107,7 +107,7 @@ const IspPage = () => {
             ],
           },
         ]}
-        title="why should we use ISP proxy?"
+        title="Why Use ISP Proxy?"
         desc="Using an ISP proxy (also known as a static residential proxy from an Internet Service Provider) gives you the best of both worlds: the legitimacy of a residential IP and the speed/stability of a datacenter connection."
       />
       <div className="py-28"></div>

@@ -52,28 +52,28 @@ const RotatingResiPage = () => {
       <ProxyPlans
         plans={[
           {
-            plan: "1 GB",
-            perPlan: "$3.50",
-            tag: "/Price Per GB",
-            bookmark: true,
-            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 3.5,
-          },
-          {
             plan: "5 GB",
             perPlan: "$3.50",
             tag: "/Price Per GB",
             bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 12.5,
+            totalPrice: 17.5,
           },
           {
             bookmark: false,
-            plan: "10 GB",
-            perPlan: "$3.50",
+            plan: "25 GB",
+            perPlan: "$2.50",
             tag: "/Price Per GB",
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 20.5,
+            totalPrice: 62.5,
+          },
+          {
+            bookmark: false,
+            plan: "100 GB",
+            perPlan: "$2.00",
+            tag: "/Price Per GB",
+            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
+            totalPrice: 200.0,
           },
         ]}
         title="Buy Residential Proxy Bandwidth"
