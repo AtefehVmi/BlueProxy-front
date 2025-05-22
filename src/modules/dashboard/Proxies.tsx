@@ -36,7 +36,7 @@ const Proxies = () => {
         <ProxyCard
           icon={IspIcon}
           proxyName="ISP Proxies"
-          price={4}
+          price={6}
           startAt=""
           desc="Assign static, ISP-backed IP addresses for stable, long-term connections."
           useCases={["Account Management", "Brand Protection"]}

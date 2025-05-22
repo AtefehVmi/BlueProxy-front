@@ -14,6 +14,7 @@ type PlanProps = {
   totalPrice: number;
   bookmark?: boolean;
   tag?: string;
+  link?: string;
 };
 
 const Plan: React.FC<PlanProps> = ({
@@ -23,6 +24,7 @@ const Plan: React.FC<PlanProps> = ({
   totalPrice,
   bookmark,
   tag,
+  link,
 }) => {
   return (
     <div
@@ -76,7 +78,7 @@ const Plan: React.FC<PlanProps> = ({
         </div>
       </div>
 
-      <Link className="" href={"https://dashboard.beyondproxy.io"}>
+      <Link className="" href={link ?? "https://dashboard.beyondproxy.io"}>
         <Button className="w-full mt-3">Self-Checkout</Button>
       </Link>
     </div>

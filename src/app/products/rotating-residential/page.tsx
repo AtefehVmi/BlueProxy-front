@@ -77,9 +77,14 @@ const RotatingResiPage = () => {
           },
         ]}
         title="Buy Residential Proxy Bandwidth"
+        link="https://dashboard.beyondproxy.io/rotating-residential/purchase"
       />
       <div className="py-28"></div>
       <WhyThisProxy
+        title="why should we use residential proxy?"
+        desc="Great question! Using a residential proxy gives you a serious edge when
+        it comes to privacy, access, and avoiding detection. Here's a
+        deeper look at why you’d want to use one:"
         tabs={[
           {
             id: 0,
@@ -116,10 +121,6 @@ const RotatingResiPage = () => {
             ],
           },
         ]}
-        title="why should we use residential proxy?"
-        desc="Great question! Using a residential proxy gives you a serious edge when
-        it comes to privacy, access, and avoiding detection. Here's a
-        deeper look at why you’d want to use one:"
       />
       <div className="py-28"></div>
       <BusinessProxyUsage bgTexture={false} />

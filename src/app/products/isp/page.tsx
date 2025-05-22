@@ -50,6 +50,8 @@ const IspPage = () => {
       />
       <div className="py-52"></div>
       <ProxyPlans
+        title="Buy ISP Proxy Plan"
+        link="https://dashboard.beyondproxy.io/isp-proxies/purchase"
         plans={[
           {
             plan: "1 Days",
@@ -70,7 +72,6 @@ const IspPage = () => {
             totalPrice: 16.0,
           },
         ]}
-        title="Buy ISP Proxy Plan"
       />
       <div className="py-28"></div>
       <WhyThisProxy

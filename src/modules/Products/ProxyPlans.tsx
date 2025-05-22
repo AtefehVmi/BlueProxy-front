@@ -11,9 +11,9 @@ type Plans = {
   bookmark: boolean;
 };
 
-type Props = { title: string; plans: Plans[] };
+type Props = { title: string; link?: string; plans: Plans[] };
 
-const ProxyPlans: React.FC<Props> = ({ title, plans }) => {
+const ProxyPlans: React.FC<Props> = ({ title, link, plans }) => {
   return (
     <div
       id="pricing"
@@ -40,6 +40,7 @@ const ProxyPlans: React.FC<Props> = ({ title, plans }) => {
             tag={plan.tag}
             desc={plan.desc}
             totalPrice={plan.totalPrice}
+            link={link}
           />
         ))}
       </div>
