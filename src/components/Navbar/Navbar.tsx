@@ -56,10 +56,11 @@ const Navbar = ({
             )}
           >
             <li className={cn("relative group", style.li)}>
-              <div
+              <button
                 className={cn(
                   "text-sm font-normal",
-                  "flex gap-1.5 items-center hover:text-black/70 dark:hover:text-white"
+                  "flex gap-1.5 items-center hover:text-black/70 dark:hover:text-white",
+                  style.proxiesMenuButton
                 )}
               >
                 <p className="cursor-pointer">Proxies</p>
@@ -69,7 +70,7 @@ const Navbar = ({
                 <ProxiesMenu
                   className={`absolute top-4 left-0 ${style.proxyMenu}`}
                 />
-              </div>
+              </button>
             </li>
             <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
               <a href="#pricing">Pricing</a>
