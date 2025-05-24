@@ -15,6 +15,7 @@ interface ProxyCardProps {
   startAt: string;
   useCases: string[];
   bookmark?: boolean;
+  link?: string;
 }
 
 const ProxyCard: React.FC<ProxyCardProps> = ({
@@ -25,6 +26,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
   startAt,
   useCases,
   bookmark,
+  link,
 }) => {
   return (
     <div
@@ -71,7 +73,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
 
       <p className="text-xs font-medium text-grey3 mt-2.5">{desc}</p>
 
-      <Link href={"https://dashboard.beyondproxy.io"}>
+      <Link href={link ?? "https://dashboard.beyondproxy.io"}>
         <Button className="mt-3 w-full">Self-Checkout</Button>
       </Link>
 
