@@ -28,7 +28,7 @@ const RotatingResiPage = () => {
         firstBtnText="Buy Now"
         firstBtnUrl="https://dashboard.beyondproxy.io"
         secBtnText="Pricing"
-        secBtnUrl="https://dashboard.beyondproxy.io"
+        secBtnUrl="#pricing"
         title="Residential Proxies: The Ultimate Guide to Anonymous Browsing"
         desc="Leverage Real IP Addresses for Seamless, Undetectable Web Scraping & Automation"
         image={ResidentialImage}
@@ -52,34 +52,39 @@ const RotatingResiPage = () => {
       <ProxyPlans
         plans={[
           {
-            plan: "1 GB",
-            perPlan: "$3.50",
-            tag: "/Price Per GB",
-            bookmark: true,
-            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 3.5,
-          },
-          {
             plan: "5 GB",
             perPlan: "$3.50",
             tag: "/Price Per GB",
             bookmark: false,
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 12.5,
+            totalPrice: 17.5,
           },
           {
             bookmark: false,
-            plan: "10 GB",
-            perPlan: "$3.50",
+            plan: "25 GB",
+            perPlan: "$2.50",
             tag: "/Price Per GB",
             desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
-            totalPrice: 20.5,
+            totalPrice: 62.5,
+          },
+          {
+            bookmark: false,
+            plan: "100 GB",
+            perPlan: "$2.00",
+            tag: "/Price Per GB",
+            desc: "Residential proxies are IP addresses provided by Internet Service Providers to homeowners.",
+            totalPrice: 200.0,
           },
         ]}
         title="Buy Residential Proxy Bandwidth"
+        link="https://dashboard.beyondproxy.io/rotating-residential/purchase"
       />
       <div className="py-28"></div>
       <WhyThisProxy
+        title="why should we use residential proxy?"
+        desc="Great question! Using a residential proxy gives you a serious edge when
+        it comes to privacy, access, and avoiding detection. Here's a
+        deeper look at why you’d want to use one:"
         tabs={[
           {
             id: 0,
@@ -116,10 +121,6 @@ const RotatingResiPage = () => {
             ],
           },
         ]}
-        title="why should we use residential proxy?"
-        desc="Great question! Using a residential proxy gives you a serious edge when
-        it comes to privacy, access, and avoiding detection. Here's a
-        deeper look at why you’d want to use one:"
       />
       <div className="py-28"></div>
       <BusinessProxyUsage bgTexture={false} />

@@ -32,14 +32,16 @@ const Proxies = () => {
           startAt=""
           desc="Rotate through pools of real-home IPs to stay undetected and avoid blocks."
           useCases={["Live Monitoring", "Data Scraping"]}
+          link="https://dashboard.beyondproxy.io/rotating-residential/purchase"
         />
         <ProxyCard
           icon={IspIcon}
           proxyName="ISP Proxies"
-          price={4}
+          price={6}
           startAt=""
           desc="Assign static, ISP-backed IP addresses for stable, long-term connections."
           useCases={["Account Management", "Brand Protection"]}
+          link="https://dashboard.beyondproxy.io/isp-proxies/purchase"
         />
         <ProxyCard
           icon={DatacenterIcon}
@@ -48,6 +50,7 @@ const Proxies = () => {
           startAt=""
           desc="Leverage high-speed, low-latency IPs hosted in Tier-1 datacenters."
           useCases={["High Volume Scraping", "Low-Latency Bots"]}
+          link="https://dashboard.beyondproxy.io/datacenter-proxies/purchase"
         />
       </div>
     </div>

@@ -5,9 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const proxyItems = [
-  { name: "Residential proxy", href: "/products/rotating-residential" },
+  { name: "Residential Proxy", href: "/products/rotating-residential" },
   //   { name: "Rotating proxy", href: "/products/datacenter" },
-  { name: "ISP proxy", href: "/products/isp" },
+  { name: "ISP Proxy", href: "/products/isp" },
 ];
 
 const ProxiesMenu = ({ className }: { className?: string }) => {
