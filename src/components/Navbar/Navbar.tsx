@@ -16,6 +16,7 @@ import ThemeToggle from "../ThemeToggle";
 import { useTheme } from "next-themes";
 import DarkLogo from "public/logo-dark.svg";
 import ProxiesMenu from "./ProxiesMenu";
+import { usePathname, useRouter } from "next/navigation";
 
 const Navbar = ({
   hasCookie,
@@ -28,10 +29,23 @@ const Navbar = ({
   const [openMenu, setOpenMenu] = useState(false);
   const { theme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
+  const router = useRouter();
+  const pathname = usePathname();
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  const handlePricingClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+
+    if (pathname !== "/") {
+      router.push("/#pricing");
+    } else {
+      const section = document.getElementById("pricing");
+      section?.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   const currentTheme = resolvedTheme || theme;
 
@@ -71,8 +85,11 @@ const Navbar = ({
                 />
               </div>
             </li>
-            <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
-              <a href="#pricing">Pricing</a>
+            <li
+              onClick={handlePricingClick}
+              className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white"
+            >
+              <a>Pricing</a>
             </li>
             <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
               <a href="#locations">Locations</a>

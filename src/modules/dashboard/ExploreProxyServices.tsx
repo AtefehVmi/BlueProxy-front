@@ -62,7 +62,7 @@ const ExploreProxyServices = () => {
     <div
       className={cn("p-5 lg:p-20 dark:bg-dark-200", activeTab.containerColor)}
     >
-      <div className="flex flex-col items-center text-center px-3 sm:px-0">
+      <div className="flex flex-col items-center text-center px-3 sm:px-0 overflow-hidden">
         <p className="text-10 font-medium text-lightBlue">
           Unique Proxies, Ultimate Performance
         </p>
@@ -74,12 +74,14 @@ const ExploreProxyServices = () => {
           offer.
         </TextSm>
 
-        <TabGroup
-          className="mt-8 whitespace-nowrap"
-          tabs={tabs}
-          activeTab={activeTab}
-          onTabChange={setActiveTab}
-        />
+        <div className="overflow-auto w-full scrollbar-hide">
+          <TabGroup
+            className="mt-8 whitespace-nowrap"
+            tabs={tabs}
+            activeTab={activeTab}
+            onTabChange={setActiveTab}
+          />
+        </div>
       </div>
     </div>
   );

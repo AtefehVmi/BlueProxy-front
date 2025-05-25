@@ -5,6 +5,29 @@ import StatsIcon from "public/icons/stats.svg";
 import GatherIcon from "public/icons/gather.svg";
 import FastICon from "public/icons/fast.svg";
 
+const cardsData = [
+  {
+    Icon: FastICon,
+    title: "Fastest in the Market",
+    desc: "Gather data and scale quickly using a dynamic proxy network with 24/7 IP availability and 0% fail rates.",
+  },
+  {
+    Icon: StickyIcon,
+    title: "Sticky IP Sessions",
+    desc: "Control your residential rotating proxy sessions with sticky IPs and adjust the IP sessions to your needs",
+  },
+  {
+    Icon: StatsIcon,
+    title: "API for Stats",
+    desc: "All usage statistics are available in near real-time for retrieval via a simple API.",
+  },
+  {
+    Icon: GatherIcon,
+    title: "Gather any Data",
+    desc: "Whether your use case is SEO, Social, price comparison etc, NetNut can handle any target.",
+  },
+];
+
 const ServiceSection = ({
   className,
   containerClass,
@@ -17,7 +40,7 @@ const ServiceSection = ({
   return (
     <div
       className={cn(
-        "relative max-w-1040 rounded-lg overflow-hidden",
+        "relative max-w-1040 rounded-lg overflow-hidden mx-auto",
         containerClass
       )}
     >
@@ -34,58 +57,36 @@ const ServiceSection = ({
         )}
       ></div>
 
-      <div className="flex mt-89 gap-7 -ml-32">
-        <ServiceCard
-          className={className}
-          Icon={FastICon}
-          title="Fastest in the Market"
-          desc="Gather data and scale quickly using a dynamic proxy network with 24/7 IP availability and 0% fail rates."
-        />
-        <ServiceCard
-          className={className}
-          Icon={StickyIcon}
-          title="Sticky IP Sessions"
-          desc="Control your residential rotating proxy sessions with sticky IPs and adjust the IP sessions to your needs"
-        />
-        <ServiceCard
-          className={className}
-          Icon={StatsIcon}
-          title="API for Stats"
-          desc="All usage statistics are available in near real-time for retrieval via a simple API."
-        />
-        <ServiceCard
-          className={className}
-          Icon={GatherIcon}
-          title="Gather any Data"
-          desc="Whether your use case is SEO, Social, price comparison etc, NetNut can handle any target."
-        />
-      </div>
+      <div className="overflow-hidden">
+        <div className="animate-scrollRight">
+          <div className="flex mt-89 gap-7 -ml-32">
+            {[...Array(4)].flatMap(() =>
+              cardsData.map(({ Icon, title, desc }, i) => (
+                <ServiceCard
+                  key={`${title}-${i}-${Math.random()}`}
+                  className={className}
+                  Icon={Icon}
+                  title={title}
+                  desc={desc}
+                />
+              ))
+            )}
+          </div>
 
-      <div className="flex gap-7 mb-16 mt-7 -ml-10">
-        <ServiceCard
-          className={className}
-          Icon={StickyIcon}
-          title="Sticky IP Sessions"
-          desc="Control your residential rotating proxy sessions with sticky IPs and adjust the IP sessions to your needs"
-        />
-        <ServiceCard
-          className={className}
-          Icon={StatsIcon}
-          title="API for Stats"
-          desc="All usage statistics are available in near real-time for retrieval via a simple API."
-        />
-        <ServiceCard
-          className={className}
-          Icon={GatherIcon}
-          title="Gather any Data"
-          desc="Whether your use case is SEO, Social, price comparison etc, NetNut can handle any target."
-        />
-        <ServiceCard
-          className={className}
-          Icon={FastICon}
-          title="Fastest in the Market"
-          desc="Gather data and scale quickly using a dynamic proxy network with 24/7 IP availability and 0% fail rates."
-        />
+          <div className="flex gap-7 mb-16 mt-7 -ml-10">
+            {[...Array(4)].flatMap(() =>
+              cardsData.map(({ Icon, title, desc }, i) => (
+                <ServiceCard
+                  key={`bottom-${title}-${i}-${Math.random()}`}
+                  className={className}
+                  Icon={Icon}
+                  title={title}
+                  desc={desc}
+                />
+              ))
+            )}
+          </div>
+        </div>
       </div>
     </div>
   );

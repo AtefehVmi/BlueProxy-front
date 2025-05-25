@@ -23,15 +23,18 @@ type Props = {
   bgTexture?: boolean;
 };
 
-const Location = ({ location, btnUrl, locations, bgTexture }: Props) => {
+const Location = ({ location, locations, bgTexture }: Props) => {
   const { theme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
+  const [showAll, setShowAll] = useState(false);
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
   const currentTheme = resolvedTheme || theme;
+
+  const displayedLocations = showAll ? locations : locations.slice(0, 12);
 
   return (
     <div className="max-w-1512 mx-auto relative">
@@ -61,7 +64,7 @@ const Location = ({ location, btnUrl, locations, bgTexture }: Props) => {
           {location}
         </p>
         <div className="mt-9 grid grid-cols-6 gap-5">
-          {locations.map((location) => (
+          {displayedLocations.map((location) => (
             <div
               className={cn(
                 "rounded-lg p-3 bg-white/60 border border-border-gray flex flex-col items-center",
@@ -76,7 +79,7 @@ const Location = ({ location, btnUrl, locations, bgTexture }: Props) => {
                 src={`/flags/${location.flag}.png`}
                 alt="flag"
               />
-              <TextSm className="font-medium text-black dark:text-white mt-3">
+              <TextSm className="font-medium text-black dark:text-white mt-3 text-center">
                 {location.name}
               </TextSm>
               <TextXs className="text-black/70 dark:text-white/70 mt-2">
@@ -85,13 +88,20 @@ const Location = ({ location, btnUrl, locations, bgTexture }: Props) => {
             </div>
           ))}
         </div>
-        <div className="flex items-center justify-center mt-12">
-          <Button href={btnUrl} variant="secondary">
-            View More
-          </Button>
-        </div>
+
+        {locations.length > 12 && (
+          <div className="flex items-center justify-center mt-12">
+            <Button
+              variant="secondary"
+              onClick={() => setShowAll((prev) => !prev)}
+            >
+              {showAll ? "View Less" : "View More"}
+            </Button>
+          </div>
+        )}
       </div>
     </div>
   );
 };
+
 export default Location;
