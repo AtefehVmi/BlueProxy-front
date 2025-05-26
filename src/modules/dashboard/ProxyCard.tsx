@@ -4,7 +4,7 @@ import TextXs from "@/components/Typography/TextXs";
 import cn from "@/utils/cn";
 import Image from "next/image";
 import React from "react";
-import BookmarkImage from "public/proxy-tag.svg";
+import BookmarkImage from "public/icons/bookmark.svg";
 import Link from "next/link";
 
 interface ProxyCardProps {
@@ -38,9 +38,7 @@ const ProxyCard: React.FC<ProxyCardProps> = ({
         <Image
           src={BookmarkImage}
           alt="bookmark"
-          width={23}
-          height={40}
-          className="absolute top-0 right-2"
+          className="absolute h-10 w-auto -top-[4.5px] right-2"
           quality={100}
         />
       )}
