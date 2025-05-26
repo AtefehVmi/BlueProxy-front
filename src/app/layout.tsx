@@ -6,6 +6,7 @@ import { ScreenProvider } from "../contexts/ScreenContext";
 import Navbar from "@/components/Navbar/Navbar";
 import { Providers } from "./providers";
 import { cookies } from "next/headers";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
@@ -55,6 +56,7 @@ export default async function RootLayout({
   return (
     <html lang="en">
       <body className={`${instrumentSans.variable} antialiased`}>
+        <GoogleAnalytics gaId="G-1L1XLCTZF8" />
         <Providers>
           <ScreenProvider>
             <Navbar className="mt-8 px-3 lg:px-0" hasCookie={hasCookie} />
