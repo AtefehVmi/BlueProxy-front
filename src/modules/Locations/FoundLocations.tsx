@@ -6,14 +6,16 @@ import ArrowDownIcon from "public/icons/big-arrow-down.svg";
 import ArrowDarkIcon from "public/icons/arrow-down-dark.svg";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
+import TextSm from "@/components/Typography/TextSm";
 
 type Location = { name: string; flag: string; number: string };
 
-type Props = { location: Location };
+type Props = { location: Location; locations: string[] };
 
-const FoundLocations = ({ location }: Props) => {
+const FoundLocations = ({ location, locations }: Props) => {
   const { theme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     setMounted(true);
@@ -37,6 +39,7 @@ const FoundLocations = ({ location }: Props) => {
           </p>
         </div>
         <Image
+          onClick={() => setIsOpen((prev) => !prev)}
           src={
             mounted
               ? currentTheme === "dark"
@@ -45,9 +48,27 @@ const FoundLocations = ({ location }: Props) => {
               : null
           }
           alt=""
-          className="cursor-pointer"
+          className={cn(
+            "cursor-pointer transition-transform duration-300",
+            isOpen && "rotate-180"
+          )}
         />
       </div>
+      {isOpen && (
+        <>
+          <div className="w-full h-px mt-6 mb-8 bg-[#E9F2F7] dark:bg-border-dark-300"></div>
+          <div className="max-w-[804px] mx-auto flex flex-wrap gap-4">
+            {locations.map((loc) => (
+              <TextSm
+                className="border rounded border-[#CECECE] dark:border-border-dark-300 py-2.5 px-4 text-[#383838] dark:text-white"
+                key={loc}
+              >
+                {loc}
+              </TextSm>
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 };

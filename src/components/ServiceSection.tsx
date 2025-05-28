@@ -28,6 +28,31 @@ const cardsData = [
   },
 ];
 
+const cardsDataSecond = [
+  {
+    Icon: StatsIcon,
+    title: "API for Stats",
+    desc: "All usage statistics are available in near real-time for retrieval via a simple API.",
+  },
+  {
+    Icon: GatherIcon,
+    title: "Gather any Data",
+    desc: "Whether your use case is SEO, Social, price comparison etc, NetNut can handle any target.",
+  },
+
+  {
+    Icon: FastICon,
+    title: "Fastest in the Market",
+    desc: "Gather data and scale quickly using a dynamic proxy network with 24/7 IP availability and 0% fail rates.",
+  },
+
+  {
+    Icon: StickyIcon,
+    title: "Sticky IP Sessions",
+    desc: "Control your residential rotating proxy sessions with sticky IPs and adjust the IP sessions to your needs",
+  },
+];
+
 const ServiceSection = ({
   className,
   containerClass,
@@ -75,7 +100,7 @@ const ServiceSection = ({
 
           <div className="flex gap-7 mb-16 mt-7 -ml-10">
             {[...Array(4)].flatMap(() =>
-              cardsData.map(({ Icon, title, desc }, i) => (
+              cardsDataSecond.map(({ Icon, title, desc }, i) => (
                 <ServiceCard
                   key={`bottom-${title}-${i}-${Math.random()}`}
                   className={className}

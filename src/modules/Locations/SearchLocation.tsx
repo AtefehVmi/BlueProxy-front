@@ -56,7 +56,7 @@ const SearchLocation = ({
       />
 
       {filteredLocations[0] && (
-        <FoundLocations location={filteredLocations[0]} />
+        <FoundLocations locations={[]} location={filteredLocations[0]} />
       )}
     </div>
   );
