@@ -19,7 +19,7 @@ const navigation = [
 const services = [
   { name: "Residential Proxies", href: "/products/rotating-residential" },
   { name: "ISP Proxies", href: "/products/isp" },
-  { name: "Datacenter Proxies", href: "" },
+  { name: "Datacenter Proxies", href: "/" },
 ];
 
 const Footer = () => {
