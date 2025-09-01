@@ -8,7 +8,7 @@ import LogoIcon from "public/logo.svg";
 import MenuIcon from "public/icons/menu-icon.svg";
 import Button from "../Button";
 import { useTheme } from "next-themes";
-import DarkLogo from "public/logo-dark.svg";
+import DarkLogo from "public/logo.svg";
 import DarkMenuIcon from "public/icons/menu-dark.svg";
 import ThemeToggle from "../ThemeToggle";
 
@@ -38,9 +38,9 @@ const HamburgerMenu: React.FC<HamburgerMenuProps> = ({ setCloseMenu }) => {
           <Link href={""}>
             {mounted ? (
               currentTheme === "dark" ? (
-                <Image src={DarkLogo} alt="logo" />
+                <Image src={DarkLogo} alt="logo" className="max-w-24 h-auto" />
               ) : (
-                <Image src={LogoIcon} alt="logo" />
+                <Image src={LogoIcon} alt="logo" className="max-w-24 h-auto" />
               )
             ) : null}
           </Link>

@@ -13,12 +13,12 @@ import DashboardImage from "public/bottom-dashboard.png";
 import DarkDashImage from "public/dashboard-dark.png";
 
 export const metadata: Metadata = {
-  title: "BeyondProxy",
+  title: "BlueProxy",
   description:
     "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
   robots: "index",
   openGraph: {
-    title: "BeyondProxy",
+    title: "BlueProxy",
     description:
       "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
     images: ["/meta-logo.png"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "BeyondProxy",
+    title: "BlueProxy",
     description:
       "Residential proxies with 150+ Countries. Astonishing pool of 15M+ IP addresses",
     images: ["/meta-logo.png"],

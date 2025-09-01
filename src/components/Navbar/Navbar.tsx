@@ -14,7 +14,7 @@ import { useEffect, useState } from "react";
 import HamburgerMenu from "./HamburgerMenu";
 import ThemeToggle from "../ThemeToggle";
 import { useTheme } from "next-themes";
-import DarkLogo from "public/logo-dark.svg";
+import DarkLogo from "public/logo.svg";
 import ProxiesMenu from "./ProxiesMenu";
 import { usePathname, useRouter } from "next/navigation";
 
@@ -55,9 +55,19 @@ const Navbar = ({
         <Link href={"/"}>
           {mounted ? (
             currentTheme === "dark" ? (
-              <Image src={DarkLogo} alt="logo" quality={100} />
+              <Image
+                src={DarkLogo}
+                alt="logo"
+                quality={100}
+                className="max-w-36 h-auto"
+              />
             ) : (
-              <Image src={LogoIcon} alt="logo" quality={100} />
+              <Image
+                src={LogoIcon}
+                alt="logo"
+                quality={100}
+                className="max-w-36 h-auto"
+              />
             )
           ) : null}
         </Link>
@@ -96,7 +106,7 @@ const Navbar = ({
               <a href="#locations">Locations</a>
             </li>
             <li className="text-sm font-normal cursor-pointer hover:text-black/70 dark:hover:text-white">
-              <a href={"https://t.me/beyondproxysupport"} target="_blank">
+              <a href={"/"} target="_blank">
                 Contact Us
               </a>
             </li>
@@ -104,17 +114,17 @@ const Navbar = ({
         </nav>
         {hasCookie ? (
           <div className="flex gap-6">
-            <Link href={"https://dashboard.beyondproxy.io"}>
+            <Link href={"/"}>
               <Button>Dashboard</Button>
             </Link>
             <ThemeToggle />
           </div>
         ) : (
           <div className="flex gap-6">
-            <Link href={"https://dashboard.beyondproxy.io"}>
+            <Link href={"/"}>
               <Button>Login</Button>
             </Link>
-            <Link href={"https://dashboard.beyondproxy.io/sign-up"}>
+            <Link href={"/"}>
               <Button variant="secondary">Register</Button>
             </Link>
             <ThemeToggle />

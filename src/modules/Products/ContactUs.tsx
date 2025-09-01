@@ -22,7 +22,7 @@ const ContactUs = () => {
           <p className="font-bold text-2xl text-white">
             Contact Us to claim your free trial
           </p>
-          <Link href={"https://t.me/beyondproxysupport"} target="_blank">
+          <Link href={"PLACEHOLDER_HREF"} target="_blank">
             <Button
               variant={
                 mounted

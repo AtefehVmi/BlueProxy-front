@@ -7,13 +7,13 @@ import TextSm from "./Typography/TextSm";
 import TextXs from "./Typography/TextXs";
 import Button from "./Button";
 import Link from "next/link";
-import DarkLogo from "public/logo-dark.svg";
+import DarkLogo from "public/logo.svg";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
 const navigation = [
-  { name: "Login", href: "https://dashboard.beyondproxy.io/sign-in" },
-  { name: "Register", href: "https://dashboard.beyondproxy.io/sign-up" },
+  { name: "Login", href: "/" },
+  { name: "Register", href: "/" },
 ];
 
 const services = [
@@ -42,9 +42,19 @@ const Footer = () => {
         <div>
           {mounted ? (
             currentTheme === "dark" ? (
-              <Image src={DarkLogo} alt="" quality={100} />
+              <Image
+                src={DarkLogo}
+                alt=""
+                quality={100}
+                className="max-w-36 h-auto"
+              />
             ) : (
-              <Image src={Logo} alt="" quality={100} />
+              <Image
+                src={Logo}
+                alt=""
+                quality={100}
+                className="max-w-36 h-auto"
+              />
             )
           ) : null}
           <TextSm className="mt-3 text-black/70 dark:text-white/70">
@@ -55,7 +65,7 @@ const Footer = () => {
             <TextXs className="text-lightBlue font-medium">
               NEED LARGER QUANTITIES?
             </TextXs>
-            <Link href={"https://t.me/beyondproxysupport"} target="_blank">
+            <Link href={"/"} target="_blank">
               <Button variant="secondary">Chat with an agent</Button>
             </Link>
           </div>
